@@ -1,0 +1,63 @@
+---
+title: "Chapter 17 Solutions"
+subtitle: "Practice Exercises and Worked Examples"
+number-sections: false
+---
+
+::::: hero
+::: kicker
+PRACTICE · REPETITION · TRY AGAIN
+:::
+
+::: hero-heading
+Suggested Solutions
+:::
+
+These are just suggested answers. There are many ways to answer these questions.
+:::::
+
+
+```{r}
+# ============================================================
+# EPI CURVES : SOLUTIONS
+# Work through the tasks in order in your R Project.
+# You will need the lubridate, ggplot2, and dplyr packages.
+# ============================================================
+
+# TASK 0: Load the libraries
+library(lubridate) #for formatting dates
+library(tidyverse) #loads dplyr & ggplot2!
+
+# TASK 1: Load the data/epi_curve_data_country.csv file
+epicurve <- read.csv("data/epi_curve_data_country.csv")
+
+#always a good idea to inspect it:
+glimpse(epicurve)
+
+# TASK 2: Format the variable Illness_Date into an R date format
+# notice that date is in year-month-day format, so we should use
+# the ymd() function from lubridate
+
+epicurve$Illness_Date2 <- ymd(epicurve$Illness_Date)
+
+# check at our work
+glimpse(epicurve)
+
+# TASK 3: Plot the epi curve
+ggplot(epicurve, aes(x = Illness_Date2)) +
+  geom_histogram(binwidth = 1, fill = "steelblue", color = "black") 
+
+# TASK 4: Make a nice plot with a descriptive title, axis labels, etc.
+ggplot(epicurve, aes(x = Illness_Date2)) +
+  geom_histogram(binwidth = 1, fill = "steelblue", color = "black") +
+  labs(title = "Epidemic Curve", x = "Illness Date", y = "Number of Cases") +
+  theme_minimal()
+
+# TASK 5: Plot the epi curve by country (hint: facet_grid())
+ggplot(epicurve, aes(x = Illness_Date2)) +
+  geom_histogram(binwidth = 1, fill = "steelblue", color = "black") +
+  labs(title = "Epidemic Curve", x = "Illness Date", y = "Number of Cases") +
+  theme_minimal() +
+  facet_grid(Country~.)
+
+```

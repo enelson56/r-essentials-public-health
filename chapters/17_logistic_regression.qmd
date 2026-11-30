@@ -1,0 +1,189 @@
+---
+title: "Introduction to Logistic Regression in R"
+subtitle: "Logistic models"
+---
+
+::::: hero
+::: kicker
+LOGISTIC REGRESSION · ODDS RATIOs · INTERPRETATION
+:::
+
+::: hero-heading
+Dealing with binary outcomes in R
+:::
+
+Logistic regression helps us describe how a binary (dichotomous) outcome changes with one or more predictors. We will explore the model-building workflow using `R` datasets, interpret coefficients carefully, and learn how to evaluate model assumptions.
+:::::
+
+::: {.callout-note title="Learning objectives"}
+By the end of this lesson, you should be able to:
+
+1.  Fit and interpret logistic regression models for binary outcomes.
+2.  Use gtsummary::tbl_regression() to format regression results for a report.
+:::
+
+## Logistic Regression for a Binary Outcome
+
+We will use the `infert` data. Note that this is a matched case-control dataset, so the ordinary logistic regression we will fit is for demonstration purposes only. We are ignoring the matching in this example.
+
+```{r}
+library(tidyverse)
+# we will use the infert data for logistic regression
+data(infert)
+glimpse(infert)
+```
+
+When the outcome is coded 0/1 or yes/no, logistic regression models the **log odds** of the outcome. Here `case` is the binary outcome (1 = case, 0 = control) in the `infert` dataset.
+
+Let's peek at the outcome. You want to know the distribution and the reference group of the binary variable.
+
+```{r}
+infert %>% 
+  count(case)
+```
+
+Let's fit the logistic model. Here you have to include a few more arguments than a simple linear regression. The `family = binomial()` argument tells `R` to fit a logistic regression model. The coefficients are on the **log-odds scale**. We can exponentiate them `exp()` to yield **odds ratios**.
+
+```{r}
+logmodel1 <- glm(case ~ age, data = infert, family = binomial())
+summary(logmodel1)
+
+# Convert coefficients from log-odds to odds ratios
+exp(coef(logmodel1))
+round(exp(cbind(OR = coef(logmodel1), confint.default(logmodel1))), 2)
+```
+
+::: {.callout-tip title="Read this as..."}
+`glm(..., family = binomial())` fits a logistic regression. Coefficients from `summary()` are on the **log-odds scale**. `exp(coef(model3))` converts them to **odds ratios**. An odds ratio above 1 indicates higher modeled odds per unit increase in the predictor; below 1 indicates lower odds. Don't forget that odds are not the same as probabilities or risk ratios!
+:::
+
+## Multiple Logistic Regression
+
+```{r}
+logmodel2 <- glm(
+  case ~ age + education + parity + induced + spontaneous,
+  data = infert,
+  family = binomial())
+
+summary(logmodel2)
+round(exp(cbind(OR = coef(logmodel2), confint.default(logmodel2))), 2)
+```
+
+::: {.callout-tip title="Read this as..."}
+Each exponentiated coefficient is an **adjusted odds ratio** comparing observations that differ on that predictor while holding the other included predictors constant. For categorical predictors, the comparison is against the reference category shown in the model output. The `confint.default()` function provides Wald intervals; these may differ from profile-likelihood intervals produced by `confint()`.
+:::
+
+## Present Regression Results with `gtsummary`
+
+Using `summary()` and `confint()` is a bit clunky for reporting results. They are great for quick understanding of model results, but not very useful once you leave `R`.
+
+The `gtsummary` package provides a convenient way to format regression results for publication. The `tbl_regression()` function takes a fitted model object and produces a nicely formatted table of coefficients, standard errors, confidence intervals, and p-values. Complete tutorials are [here](%22https://www.danieldsjoberg.com/gtsummary/articles/tbl_regression.html%22){target="_blank"}.
+
+```{r}
+library(gtsummary)
+
+tbl_regression(logmodel1, exponentiate = TRUE) %>%
+  modify_header(label = "**Predictor**") %>%
+  modify_caption("**Table 1. Logistic regression of infertility on age**")
+```
+
+## Further Reading
+
+- [R documentation: `glm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html)
+- [gtsummary regression tables](https://www.danieldsjoberg.com/gtsummary/articles/tbl_regression.html)
+- [UCLA statistical methods resources](https://stats.oarc.ucla.edu/other/dae/)
+
+
+## Your Turn to Practice
+
+Copy the code below into an `R Script` and see if you can apply what you have learned here.
+
+```{r}
+
+# ============================================================
+# LOGISTIC REGRESSION: STUDENT PRACTICE
+# Work through the tasks in order in your R Project.
+# Use the birthwt dataset from the MASS package.
+# ============================================================
+
+# SETUP ------------------------------------------------------
+
+library(tidyverse)
+library(MASS)
+library(gtsummary)
+
+# Load the birthwt dataset
+data(birthwt)
+
+# Create a working dataset
+birth_data <- birthwt %>%
+  mutate(
+    low = factor(low, levels = c(0, 1),
+                 labels = c("Normal", "Low")),
+    smoke = factor(smoke, levels = c(0, 1),
+                   labels = c("No", "Yes")))
+
+# Outcome:
+# low   = Low birth weight (less than 2,500 grams)
+#
+# Predictors:
+# smoke = Maternal smoking during pregnancy
+# age   = Maternal age in years
+# lwt   = Maternal weight in pounds
+
+
+# PART 1: EXPLORING THE DATA ---------------------------------
+
+# TASK 1: Use count() to examine the frequency of low
+# birth weight. Calculate the percentage of infants
+# classified as having low birth weight.
+
+
+# TASK 2: Using ggplot2, create a proportional bar chart
+# comparing low birth weight by maternal smoking status.
+# Include appropriate labels and theme_classic().
+
+
+# PART 2: SIMPLE LOGISTIC REGRESSION --------------------------
+
+# TASK 3: Use glm() to fit a simple logistic regression
+# model predicting low birth weight from maternal smoking.
+# Save the model as model_1.
+# Hint: Use family = binomial.
+
+
+# TASK 4: Use summary() to examine model_1.
+# Exponentiate the regression coefficients using exp().
+# Interpret the odds ratio for maternal smoking.
+
+
+# PART 3: MULTIPLE LOGISTIC REGRESSION ------------------------
+
+# TASK 5: Fit a multiple logistic regression model
+# predicting low birth weight from smoke, age, and lwt.
+# Save the model as model_2.
+# Examine the results using summary().
+
+
+# TASK 6: Exponentiate the coefficients from model_2
+# to obtain adjusted odds ratios.
+# Compare the odds ratio for smoking between model_1
+# and model_2. Did the association change after adjustment?
+
+
+# PART 4: PRESENTING REGRESSION RESULTS -----------------------
+
+# TASK 7: Use gtsummary::tbl_regression() to present model_2
+# in a formatted table. Include adjusted odds ratios,
+# 95% confidence intervals, and p-values.
+# Hint: Use exponentiate = TRUE.
+# Use bold_p() to highlight statistically significant results.
+
+
+# REFLECTION -------------------------------------------------
+# How does interpreting an odds ratio differ from interpreting
+# a coefficient in linear regression?
+# What does an odds ratio greater than 1 indicate?
+# Write your answers as comments below.
+
+```

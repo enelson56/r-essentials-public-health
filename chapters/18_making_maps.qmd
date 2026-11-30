@@ -1,0 +1,320 @@
+---
+title: "Mapping Public Health Data in R"
+subtitle: "Placing health on the map"
+---
+
+::::: hero
+::: kicker
+SPATIAL DATA · CHOROPLETH MAPS · US CENSUS
+:::
+
+::: hero-heading
+Putting Public Health on the Map
+:::
+
+Where people live matters for understanding population health. Learn to retrieve shapefiles, connect them to Census estimates, and communicate geographic patterns through reproducible maps in R.
+:::::
+
+::: {.callout-note title="Learning objectives"}
+By the end of this lesson, you should be able to:
+
+1.  Retrieve county boundaries using `tigris`.
+2.  Explain the structure of an `sf` object.
+3.  Import supplied county-level Census data from a CSV.
+4.  Merge geographic and tabular data using reliable county identifiers.
+5.  Make a choropleth map of county-level data using `ggplot2`.
+:::
+
+## Packages and Setup
+
+Install these packages **once** in the RStudio Console:
+
+```{r eval=FALSE}
+install.packages(c("sf", "tigris", "ggspatial"))
+```
+
+```{r}
+library(tidyverse)
+library(sf)
+library(tigris)
+library(ggspatial)
+
+options(tigris_use_cache = TRUE)
+```
+
+::: {.callout-tip title="Read this as..."}
+`options(tigris_use_cache = TRUE)` tells `tigris` to reuse previously downloaded geographic files when possible.
+:::
+
+## Understanding Spatial Data and `sf`
+
+**Geometry** <br> A traditional data frame has rows (observations) and columns (variables). An **`sf` object** is a data frame with an additional *geometry* column that stores geographic shapes: points, lines, or polygons. Counties are represented as polygons. Each row can therefore contain a county name, its GEOID, and its boundary.
+
+**Coordinate Reference System (CRS)** <br> An `sf` object also records a **coordinate reference system (CRS)**, which tells mapping software how its coordinates relate to locations on Earth. Use `st_crs()` to inspect it and `st_transform()` when a different projection is needed. A CRS transformation is different from simply changing the CRS label.
+
+::: {.callout-note title="Read this as..."}
+Think of an `sf` object as a spreadsheet in which every county row carries its own outline. `geom_sf()` reads those outlines and draws them without requiring you to manually specify longitude and latitude columns.
+:::
+
+## Download Utah County Boundaries with `tigris`
+
+The `tigris` package retrieves US Census geographic data. The `counties()` function downloads county boundaries for a given state. The `cb = TRUE` argument requests generalized cartographic boundaries, which are smaller and convenient for teaching maps. There are several other shapefiles available, you should go [here](https://cran.r-project.org/web/packages/tigris/refman/tigris.html) for more information.
+
+Here we will download Utah county boundaries for 2022 and inspect the resulting `sf` object.
+
+```{r}
+utah_counties <- counties(
+  state = "UT",
+  year = 2022,
+  cb = TRUE,
+  class = "sf")
+
+class(utah_counties)
+nrow(utah_counties)
+```
+
+Let's look at some of the columns in the attribute table and the geometry type. The `GEOID` column is a five-character identifier that uniquely identifies each county. The `NAME` column contains the county name. Here we use `st_drop_geometry()` to ***temporarily*** remove the geometry for an easier look at the attribute table. This does **not** change the original object.
+
+```{r}
+utah_counties %>% 
+  st_drop_geometry() %>% 
+  select(STATEFP, COUNTYFP, GEOID, NAME) %>% 
+  head()
+```
+
+Let's look at the geometry type and the coordinate reference system (CRS) of the `utah_counties` object.
+
+```{r}
+st_geometry_type(utah_counties) %>% 
+  table()
+
+st_crs(utah_counties)
+```
+
+::: {.callout-tip title="Read this as..."}
+`counties(state = "UT")` requests counties in Utah; `year = 2022` selects a consistent geography vintage; `cb = TRUE` requests generalized cartographic boundaries, which are smaller and convenient for quick maps. `class = "sf"` returns a spatial data frame. `st_drop_geometry()` temporarily removes the geometry for an easier look at the attribute table—it does **not** change the original object.
+:::
+
+## Let's make our first map!
+
+To map an `sf` object, you use the `geom_sf()` function in `ggplot2`. The `fill` argument controls the color of the polygons, and the `color` argument controls the outline color. The `linewidth` argument controls the thickness of the outlines. The `theme_void()` function removes axes and background elements for a cleaner map.
+
+```{r}
+ggplot(utah_counties) +
+  geom_sf(fill = "#D9ECEB", color = "#345A66", linewidth = 0.35) +
+  labs(title = "Utah Counties", subtitle = "2022 Census cartographic boundaries") +
+  theme_void(base_size = 15) +
+  theme(plot.title = element_text(face = "bold"))
+```
+
+## Merging `sf` objects with Census Data
+
+There are several packages for pulling census data. However, they require unique API keys for each user. To shortcut the process, I have prepared a CSV file with county-level data for Utah. 
+
+Download the [census_data.csv](..data/census_data.csv){download="census_data.csv"}. Then move the census data into your project folder. 
+
+Let's look at the census data:
+
+```{r}
+census <- read.csv("data/census_data.csv", stringsAsFactors = TRUE)
+  
+nrow(census)
+names(census)
+
+census %>% 
+  select(COUNTY, TL_GEO_ID, total_pop, poverty_fpl_pct, per_capita_inc) %>% 
+  head()
+```
+
+::: {.callout-tip title="Read this as..."}
+`read.csv()` imports the file as a regular data.frame, **not** an `sf` object. `TL_GEO_ID` is the five-digit county identifier we will match with the polygon file's `GEOID`. `total_pop` is a count, `poverty_fpl_pct` is a federal poverty level percentage, and `per_capita_inc` is a measure of per capita income.
+:::
+
+## It's not you, it's me... (Merging is tricky)
+
+County GEOIDs are five-character identifiers: a **two-digit state FIPS code** followed by a **three-digit county FIPS code**. FIPS codes are unique identifiers for each county in the United States. `TL_GEO_ID` in the CSV already contains the completed ID. We will also reconstruct it from `STATEA` and `COUNTYA` so you can see how leading zeros matter.
+
+```{r}
+# A hypothetical county in a state whose FIPS code begins with zero
+paste0(1, 3)                              
+
+# "13" -- not a valid five-character county GEOID
+paste0(sprintf("%02d", 1), sprintf("%03d", 3))  # "01003"
+
+# Use the actual fields from the uploaded CSV
+census <- census %>%
+  mutate(
+    reconstructed_geoid = paste0(
+      sprintf("%02d", as.integer(STATEA)),
+      sprintf("%03d", as.integer(COUNTYA))))
+
+census %>%
+  select(COUNTY, STATEA, COUNTYA, TL_GEO_ID, reconstructed_geoid) %>%
+  head()
+
+```
+
+::: {.callout-tip title="Read this as..."}
+`paste0()` joins pieces of text with **no separator**. `sprintf("%02d", ...)` pads the state code to two digits; `sprintf("%03d", ...)` pads the county code to three. We then combine the two parts to produce exactly five characters. This prevents a county such as `49001` from accidentally becoming `491` when its county component `001` is imported as the number `1`.
+:::
+
+::: {.callout-important title="GEOIDs are labels, not measurements"}
+Never average or sum FIPS codes. Treat them as text. A join can silently lose counties when identifiers have inconsistent widths or types.
+:::
+
+## Join Census Attributes to County Polygons
+
+```{r}
+# I like to look at each data frame to get an idea of the joining variables
+head(census)
+head(utah_counties)
+```
+
+We see that `TL_GEO_ID` in the census data matches `GEOID` in the county polygons. We just need to make sure they are the same type of variable (i.e., both integers, both text, etc.). If so, we can use `left_join()` to merge the two datasets. The `by` argument specifies which columns to match on.
+
+```{r}
+# Check to see that the merging variables are the same type
+class(census$TL_GEO_ID)
+class(utah_counties$GEOID)
+```
+
+They are different types, so we need to convert one of them to match the other. We will convert `TL_GEO_ID` to character to match `GEOID`.
+
+```{r}
+census <- census %>%
+  mutate(TL_GEO_ID = as.character(TL_GEO_ID))
+
+class(census$TL_GEO_ID)
+```
+
+We are finally ready to merge:
+
+```{r}
+utah_map <- utah_counties %>%
+  left_join(census, by = c("GEOID" = "TL_GEO_ID"))
+
+nrow(utah_counties)
+nrow(utah_map)
+
+#check for missing
+summary(utah_map)
+
+# look at the data (without geometry)
+utah_map %>%
+  st_drop_geometry() %>%
+  select(NAME, GEOID, total_pop, poverty_fpl_pct, per_capita_inc) %>%
+  head()
+
+```
+
+::: {.callout-tip title="Read this as..."}
+`left_join(census, by = c("GEOID" = "TL_GEO_ID"))` means **match the `GEOID` column in the spatial data to `TL_GEO_ID` in the CSV**. Every county polygon stays in the result; the matching demographic values are added as new columns. `st_drop_geometry()` displays an ordinary attribute table for inspection without changing the original `utah_map` object.
+:::
+
+::: {.callout-warning title="Check your merge"}
+Always confirm that you still have **29 Utah counties**, that the CSV keys are unique, and that the mapped variable has no unexpected missing values. Matching by county name is less reliable than matching by a stable geographic identifier.
+:::
+
+<br>
+We have a successful merge, so we are ready to make a map using our new values.
+<br>
+
+## Create a Choropleth Map of Poverty
+
+```{r}
+ggplot(utah_map) +
+  geom_sf(aes(fill = poverty_fpl_pct),
+          color = "white", linewidth = 0.35) +
+  scale_fill_viridis_c(
+    option = "cividis",
+    labels = scales::label_number(suffix = "%")) +
+  labs(
+    title = "Poverty Percentage Across Utah Counties",
+    subtitle = "2017–2021 county data",
+    fill = "Poverty (%)") +
+  theme_void(base_size = 15) +
+  theme(
+    plot.title = element_text(face = "bold"),
+    legend.position = "right")
+```
+
+::: {.callout-tip title="Read this as..."}
+`geom_sf(aes(fill = poverty_fpl_pct))` colors each county polygon according to its attached poverty percentage. `scale_fill_viridis_c()` creates a continuous, colorblind-friendly legend. A darker or lighter county describes an **area-level estimate**, not the poverty status of every resident. **Don't commit the ecologic fallacy!**
+:::
+
+### Create a Choropleth Map of Per-Capita Income
+
+```{r}
+ggplot(utah_map) +
+  geom_sf(aes(fill = per_capita_inc), color = "white", linewidth = 0.35) +
+  scale_fill_viridis_c(option = "cividis", 
+                       labels = scales::label_dollar()) + # adds dollar labels
+  labs(title = "Per-Capita Income Across Utah Counties",
+       subtitle = "2017–2021 county data",
+       fill = "Per-capita income") +
+  theme_void(base_size = 15)
+```
+
+::: {.callout-tip title="Read this as..."}
+Changing `fill` from `poverty_fpl_pct` to `per_capita_inc` changes the **variable represented by color**, not the county boundaries. Income is shown in dollars, where poverty was shown in percent. Always check the legend for the correct units.
+:::
+
+## Labels, Scale Bars, and North Arrows
+
+We can add in other map elements to help orient the reader. The `ggspatial` package provides a scale bar and north arrow. We can also add county labels with `geom_sf_text()`. For these elements to be accurate, we need to use a projected coordinate reference system (CRS) rather than the default geographic CRS.
+
+```{r}
+# Use a projected CRS suitable for local map annotation
+# this converts the geographic coordinates to a planar coordinate system that is better for measuring distances and adding scale bars
+
+utah_projected <- st_transform(utah_map, 26912)
+
+ggplot(utah_projected) +
+  geom_sf(aes(fill = poverty_fpl_pct), color = "white", linewidth = 0.3) +
+  geom_sf_text(aes(label = NAME), size = 2.7, check_overlap = TRUE) +
+  scale_fill_viridis_c(option = "cividis", labels = scales::label_number(suffix = "%")) +
+  ggspatial::annotation_scale(location = "bl", width_hint = 0.25) +
+  ggspatial::annotation_north_arrow(location = "tr", which_north = "true") +
+  labs(title = "Utah County Poverty with Labels", fill = "Poverty (%)") +
+  theme_void(base_size = 15)
+```
+
+::: {.callout-note title="Read this as..."}
+`st_transform(..., 26912)` reprojects the map to UTM Zone 12N (NAD83), which is appropriate for much of Utah. `geom_sf_text()` places county labels; crowded labels may overlap or be omitted. The scale bar and north arrow are helpful when geographic distance and orientation matter, but they are not mandatory on every thematic map.
+:::
+
+## Add Another Spatial Layer
+
+The original lecture overlaid roads and landmarks. You can still do this with `tigris`, but downloading statewide road features may be slow and detailed. For a manageable classroom example, retrieve primary roads for Utah and transform them to the same CRS as the counties:
+
+```{r}
+# Get Utah cities and convert to points
+utah_cities <- places(
+  state = "UT",
+  cb = TRUE) %>%
+  filter(NAME %in% c(
+    "Salt Lake City", "Provo", "Ogden",
+    "Logan", "St. George", "Moab")) %>%
+  st_point_on_surface() %>%
+  st_transform(st_crs(utah_projected))
+
+
+ggplot() +
+  geom_sf(data = utah_projected, fill = "#F4E9C9", color = "white") +
+  geom_sf(data = utah_cities, color = "navyblue", linewidth = 0.35) +
+  geom_sf_text(data = utah_cities,
+               aes(label = NAME),
+               vjust= 0.5,
+               size = 3.5,
+               fontface = "bold",
+               check_overlap = TRUE) +
+  theme_void(base_size = 15)
+```
+
+::: {.callout-tip title="Read this as..."}
+A map can contain **multiple geometry layers**: county polygons underneath the city points, with labels on top. `st_transform(st_crs(utah_projected))` ensures both spatial objects use the same coordinate system before drawing.
+:::
+
+::: {.callout-important title="Key takeaway"}
+A reproducible county map requires three pieces: trustworthy polygon boundaries, a clearly labeled county-level statistical measure, and a **reliable join key**. The GEOID connects the geography to the estimate; the `sf` geometry makes the map possible.
+:::

@@ -1,0 +1,614 @@
+"consent","age_group","biological_sex","education","food_availability","food_variety","food_quantity","avg_meals_per_day","avg_calories_per_day"
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Good","Often not enough to eat","4",1913
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","4",2503
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2148
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Enough to eat","4",1955
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1614
+"Yes","26-35","Female","No formal education","Sometimes had enough food","Very Poor","Often not enough to eat","3",2390
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1206
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","2",3203
+"Yes","26-35","Male","No formal education","Sometimes had enough food","Okay","Often not enough to eat","1",1732
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",3024
+"Yes","60+","Female","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","2",1541
+"Yes","41-60","Female","No formal education","Rarely had enough food","Okay","Often not enough to eat","4",2117
+"Yes","60+","Female","Primary School","Always had enough food","Very Good","Often not enough to eat","3",2074
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1840
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","3",3828
+"Yes","41-60","Female","High School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",1770
+"Yes","60+","Female","No formal education","Sometimes had enough food","Very Good","Often not enough to eat","2",3058
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",1112
+"Yes","41-60","Female","No formal education","Rarely had enough food","Very Good","Often not enough to eat","4",2025
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2403
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2250
+"Yes","41-60","Male","High School","Rarely had enough food","Okay","Enough to eat","3",2741
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",1696
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","4",2001
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",3146
+"Yes","60+","Male","High School","Always had enough food","Okay","Sometimes not enough to eat","4",2816
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2634
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",1938
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2178
+"Yes","26-35","Female","High School","Rarely had enough food","Okay","Sometimes not enough to eat","4",1573
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","3",2512
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2564
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1448
+"Yes","26-35","Male","High School","Rarely had enough food","Very Poor","Enough to eat","2",2293
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2596
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",2215
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","41-60","Male","High School","Rarely had enough food","Okay","Sometimes not enough to eat","2",2613
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",3021
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Enough to eat","3",2240
+"Yes","60+","Female","High School","Rarely had enough food","Okay","Sometimes not enough to eat","2",1625
+"Yes","41-60","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",1856
+"Yes","60+","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",2520
+"Yes","18-25","Female","High School","Rarely had enough food","Very Poor","Sometimes not enough to eat","2",1854
+"Yes","36-40","Male","High School","Always had enough food","Very Good","Enough to eat","1",1284
+"Yes","41-60","Female","No formal education","Rarely had enough food","Okay","Enough to eat","3",2265
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2224
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","3",2856
+"Yes","18-25","Female","Primary School","Always had enough food","Very Good","Often not enough to eat","3",2530
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2385
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","3",3253
+"Yes","60+","Female","High School","Rarely had enough food","Okay","Enough to eat","3",2005
+"Yes","36-40","Female","No formal education","Sometimes had enough food","Very Poor","Sometimes not enough to eat","2",1299
+"Yes","36-40","Female","No formal education","Rarely had enough food","Very Poor","Often not enough to eat","3",2334
+"Yes","60+","Male","No formal education","Sometimes had enough food","Okay","Enough to eat","2",1521
+"Yes","60+","Female","No formal education","Always had enough food","Okay","Enough to eat","2",1660
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","1",2952
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Poor","Enough to eat","3",2096
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",2622
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",1525
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","2",2761
+"Yes","41-60","Female","High School","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",2460
+"Yes","36-40","Male","College/University","Rarely had enough food","Very Poor","Enough to eat","2",2583
+"Yes","36-40","Male","No formal education","Rarely had enough food","Okay","Sometimes not enough to eat","3",1476
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","4",1895
+"Yes","26-35","Female","High School","Sometimes had enough food","Okay","Enough to eat","3",2643
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","3",1483
+"Yes","26-35","Male","College/University","Rarely had enough food","Okay","Often not enough to eat","4",1659
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2315
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2292
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","4",2133
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",3266
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2688
+"Yes","60+","Female","High School","Always had enough food","Okay","Enough to eat","2",1843
+"Yes","18-25","Male","College/University","Sometimes had enough food","Okay","Often not enough to eat","2",2411
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",1940
+"Yes","41-60","Male","No formal education","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",629
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","1",2176
+"Yes","36-40","Male","No formal education","Rarely had enough food","Okay","Enough to eat","1",2838
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",1549
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","3",2592
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","2",2742
+"Yes","41-60","Male","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","3",2699
+"Yes","41-60","Female","High School","Rarely had enough food","Okay","Often not enough to eat","1",1847
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","4",2356
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",2666
+"Yes","18-25","Female","Primary School","Always had enough food","Okay","Enough to eat","2",2425
+"Yes","60+","Female","High School","Rarely had enough food","Very Good","Enough to eat","2",2495
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","41-60","Male","No formal education","Rarely had enough food","Okay","Enough to eat","2",1609
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",1524
+"Yes","36-40","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",2214
+"Yes","18-25","Male","Primary School","Always had enough food","Very Poor","Sometimes not enough to eat","3",1507
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","4",2258
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",3027
+"Yes","36-40","Male","High School","Rarely had enough food","Okay","Enough to eat","2",1950
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2469
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2913
+"Yes","18-25","Female","High School","Rarely had enough food","Very Good","Enough to eat","4",1893
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2285
+"Yes","18-25","Female","High School","Rarely had enough food","Very Poor","Sometimes not enough to eat","4",2066
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","1",1304
+"Yes","18-25","Male","No formal education","Rarely had enough food","Very Good","Enough to eat","3",3337
+"Yes","26-35","Male","High School","Rarely had enough food","Okay","Enough to eat","3",1483
+"Yes","41-60","Female","High School","Rarely had enough food","Okay","Often not enough to eat","3",1979
+"Yes","36-40","Male","High School","Sometimes had enough food","Okay","Often not enough to eat","3",1654
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2356
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2972
+"Yes","18-25","Male","Primary School","Always had enough food","Very Good","Enough to eat","2",1834
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Very Poor","Often not enough to eat","1",1743
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",1824
+"Yes","60+","Female","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",1723
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2930
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","4",2585
+"Yes","18-25","Female","No formal education","Sometimes had enough food","Very Good","Often not enough to eat","1",2029
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",2411
+"Yes","36-40","Male","High School","Rarely had enough food","Okay","Enough to eat","4",3176
+"Yes","36-40","Female","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","3",2774
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2199
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",2222
+"Yes","36-40","Male","College/University","Rarely had enough food","Very Good","Enough to eat","3",1142
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2285
+"Yes","36-40","Male","No formal education","Rarely had enough food","Very Poor","Often not enough to eat","2",2370
+"Yes","60+","Male","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","3",2949
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","1",2924
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2051
+"Yes","41-60","Male","Primary School","Always had enough food","Very Poor","Sometimes not enough to eat","2",2601
+"Yes","36-40","Male","High School","Sometimes had enough food","Okay","Enough to eat","2",2061
+"Yes","36-40","Female","Primary School","Always had enough food","Very Good","Enough to eat","2",1248
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",4488
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","4",2920
+"Yes","26-35","Male","No formal education","Rarely had enough food","Very Poor","Sometimes not enough to eat","2",1951
+"Yes","60+","Male","High School","Rarely had enough food","Okay","Often not enough to eat","3",2321
+"Yes","26-35","Female","High School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2056
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","3",2738
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Poor","Often not enough to eat","2",1812
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","3",1245
+"Yes","36-40","Female","High School","Sometimes had enough food","Okay","Enough to eat","3",2225
+"Yes","18-25","Male","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","1",1411
+"Yes","36-40","Male","High School","Rarely had enough food","Very Good","Enough to eat","4",2434
+"Yes","36-40","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",1986
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",1804
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Very Poor","Enough to eat","3",2376
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",2318
+"Yes","41-60","Female","College/University","Always had enough food","Very Good","Enough to eat","2",2578
+"Yes","36-40","Female","No formal education","Always had enough food","Okay","Enough to eat","1",1531
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","60+","Female","No formal education","Sometimes had enough food","Okay","Often not enough to eat","2",1808
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1969
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","4",2478
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2197
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",2262
+"Yes","36-40","Male","College/University","Rarely had enough food","Okay","Enough to eat","3",2763
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",1637
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",1860
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","3",2362
+"Yes","41-60","Female","High School","Rarely had enough food","Very Poor","Often not enough to eat","3",2471
+"Yes","18-25","Male","No formal education","Rarely had enough food","Very Good","Enough to eat","3",3024
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",3502
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",1884
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","4",1658
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","4",2431
+"Yes","41-60","Female","High School","Rarely had enough food","Very Poor","Often not enough to eat","2",3074
+"Yes","36-40","Male","High School","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",2485
+"Yes","18-25","Male","No formal education","Always had enough food","Very Poor","Enough to eat","1",3054
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","1",2717
+"Yes","41-60","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","3",1890
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",1426
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","1",1489
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Enough to eat","3",853
+"Yes","36-40","Male","Primary School","Always had enough food","Okay","Sometimes not enough to eat","2",2401
+"Yes","36-40","Male","High School","Sometimes had enough food","Very Good","Often not enough to eat","2",2026
+"Yes","60+","Male","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","3",2351
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Good","Often not enough to eat","1",1965
+"Yes","26-35","Male","High School","Rarely had enough food","Okay","Often not enough to eat","3",2871
+"Yes","36-40","Female","High School","Sometimes had enough food","Okay","Enough to eat","3",2285
+"Yes","36-40","Male","High School","Rarely had enough food","Okay","Often not enough to eat","2",1992
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Okay","Often not enough to eat","3",1956
+"Yes","41-60","Female","Primary School","Always had enough food","Very Good","Enough to eat","3",2188
+"Yes","41-60","Female","College/University","Sometimes had enough food","Very Poor","Enough to eat","2",1168
+"Yes","26-35","Male","Primary School","Always had enough food","Okay","Sometimes not enough to eat","3",2317
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","4",1298
+"Yes","36-40","Female","High School","Sometimes had enough food","Very Good","Enough to eat","2",2096
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1902
+"Yes","18-25","Female","Primary School","Always had enough food","Okay","Enough to eat","2",2446
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1461
+"Yes","26-35","Male","College/University","Rarely had enough food","Okay","Sometimes not enough to eat","4",3078
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","4",2405
+"Yes","26-35","Female","No formal education","Rarely had enough food","Very Poor","Enough to eat","4",1664
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Often not enough to eat","4",2783
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1549
+"Yes","36-40","Male","High School","Rarely had enough food","Very Poor","Enough to eat","1",2574
+"Yes","26-35","Female","High School","Rarely had enough food","Very Poor","Sometimes not enough to eat","2",2171
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","4",2838
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","1",2546
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",1785
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Very Poor","Enough to eat","3",2565
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2067
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","4",2404
+"Yes","41-60","Male","Primary School","Always had enough food","Okay","Enough to eat","2",2011
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",1667
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",1584
+"Yes","18-25","Female","No formal education","Rarely had enough food","Very Poor","Enough to eat","3",2547
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2081
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Okay","Often not enough to eat","3",2594
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","4",2961
+"Yes","60+","Male","Primary School","Rarely had enough food","Very Good","Often not enough to eat","3",1847
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","2",2364
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",3306
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1061
+"Yes","26-35","Female","High School","Rarely had enough food","Okay","Enough to eat","2",2157
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","3",3139
+"Yes","60+","Male","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2628
+"Yes","26-35","Male","Primary School","Always had enough food","Very Poor","Often not enough to eat","3",1521
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2408
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Enough to eat","2",1665
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2150
+"Yes","60+","Female","No formal education","Rarely had enough food","Very Poor","Often not enough to eat","1",2443
+"Yes","36-40","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",2525
+"Yes","18-25","Male","No formal education","Always had enough food","Okay","Enough to eat","4",2736
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",2044
+"Yes","36-40","Female","Primary School","Always had enough food","Okay","Enough to eat","4",2260
+"Yes","36-40","Female","No formal education","Rarely had enough food","Okay","Enough to eat","1",1919
+"Yes","36-40","Female","High School","Always had enough food","Okay","Often not enough to eat","3",2599
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2206
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","2",1071
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",1420
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",2579
+"Yes","41-60","Female","No formal education","Rarely had enough food","Okay","Often not enough to eat","2",1963
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Very Good","Enough to eat","4",2064
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","41-60","Female","Primary School","Always had enough food","Very Poor","Sometimes not enough to eat","2",2431
+"Yes","18-25","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",2367
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2553
+"Yes","41-60","Male","College/University","Always had enough food","Very Good","Sometimes not enough to eat","4",2569
+"Yes","41-60","Female","College/University","Rarely had enough food","Very Good","Enough to eat","3",3575
+"Yes","36-40","Female","High School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",1857
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Often not enough to eat","1",2321
+"Yes","41-60","Female","High School","Always had enough food","Very Poor","Enough to eat","2",2582
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1246
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",3019
+"Yes","36-40","Female","High School","Sometimes had enough food","Okay","Enough to eat","3",887
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","41-60","Female","High School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",1951
+"Yes","41-60","Female","High School","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",3300
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",1324
+"Yes","60+","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2929
+"Yes","36-40","Male","High School","Rarely had enough food","Okay","Enough to eat","2",1429
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","1",1608
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",2918
+"Yes","60+","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","1",2329
+"Yes","36-40","Male","High School","Rarely had enough food","Very Good","Enough to eat","3",1857
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","4",1766
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",2619
+"Yes","41-60","Female","High School","Sometimes had enough food","Okay","Enough to eat","3",1729
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",3316
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","1",2826
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",2481
+"Yes","26-35","Female","No formal education","Rarely had enough food","Very Poor","Sometimes not enough to eat","2",4102
+"Yes","36-40","Female","High School","Rarely had enough food","Okay","Enough to eat","3",1940
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",1671
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Very Poor","Often not enough to eat","2",2135
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2370
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","4",2474
+"Yes","60+","Male","No formal education","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",2100
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","3",3056
+"Yes","18-25","Female","No formal education","Sometimes had enough food","Very Good","Often not enough to eat","2",1145
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","1",1579
+"Yes","41-60","Female","No formal education","Rarely had enough food","Very Good","Enough to eat","4",1836
+"Yes","41-60","Female","High School","Rarely had enough food","Okay","Enough to eat","1",1509
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","4",1844
+"Yes","60+","Female","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2216
+"Yes","41-60","Male","No formal education","Rarely had enough food","Okay","Enough to eat","2",2576
+"Yes","36-40","Male","College/University","Rarely had enough food","Okay","Enough to eat","3",2046
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1826
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",1536
+"Yes","60+","Female","High School","Sometimes had enough food","Okay","Often not enough to eat","2",1158
+"Yes","60+","Male","No formal education","Rarely had enough food","Okay","Often not enough to eat","4",2330
+"Yes","41-60","Male","Primary School","Always had enough food","Okay","Enough to eat","3",2213
+"Yes","60+","Male","Primary School","Always had enough food","Okay","Often not enough to eat","3",885
+"Yes","26-35","Female","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","1",2711
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",1652
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Very Poor","Enough to eat","3",2914
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2088
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",2129
+"Yes","36-40","Female","Primary School","Always had enough food","Okay","Sometimes not enough to eat","3",3038
+"Yes","18-25","Male","No formal education","Rarely had enough food","Okay","Enough to eat","3",1297
+"Yes","41-60","Female","Primary School","Always had enough food","Very Good","Enough to eat","4",2397
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Okay","Often not enough to eat","3",2258
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",1620
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","3",1646
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",1459
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",1410
+"Yes","41-60","Male","No formal education","Sometimes had enough food","Very Poor","Sometimes not enough to eat","4",2091
+"Yes","41-60","Male","College/University","Sometimes had enough food","Very Good","Sometimes not enough to eat","4",1954
+"Yes","41-60","Male","High School","Always had enough food","Very Poor","Enough to eat","1",2614
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","4",2683
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2068
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",1677
+"Yes","36-40","Male","Primary School","Always had enough food","Very Good","Often not enough to eat","1",1575
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",437
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",4145
+"Yes","41-60","Male","No formal education","Sometimes had enough food","Very Good","Enough to eat","4",2744
+"Yes","41-60","Male","Primary School","Rarely had enough food","Okay","Enough to eat","1",2355
+"Yes","18-25","Male","College/University","Rarely had enough food","Very Good","Enough to eat","4",2471
+"Yes","26-35","Female","No formal education","Rarely had enough food","Okay","Often not enough to eat","2",1539
+"Yes","60+","Female","College/University","Always had enough food","Very Good","Sometimes not enough to eat","2",1952
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","1",2436
+"Yes","60+","Female","No formal education","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",2443
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","3",2349
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","1",1401
+"Yes","41-60","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2610
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",1930
+"Yes","26-35","Female","Primary School","Always had enough food","Very Poor","Enough to eat","3",2130
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","4",2948
+"Yes","18-25","Female","High School","Rarely had enough food","Okay","Enough to eat","2",2225
+"Yes","18-25","Female","Primary School","Always had enough food","Okay","Sometimes not enough to eat","3",1261
+"Yes","36-40","Female","College/University","Rarely had enough food","Very Poor","Enough to eat","3",1645
+"Yes","60+","Female","College/University","Rarely had enough food","Okay","Enough to eat","3",1127
+"Yes","60+","Male","No formal education","Rarely had enough food","Very Poor","Enough to eat","3",2952
+"Yes","60+","Female","No formal education","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2923
+"Yes","18-25","Female","Primary School","Always had enough food","Okay","Enough to eat","3",3745
+"Yes","36-40","Male","College/University","Rarely had enough food","Okay","Sometimes not enough to eat","2",2332
+"Yes","36-40","Male","College/University","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",1980
+"Yes","36-40","Female","High School","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2417
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",1274
+"Yes","41-60","Female","No formal education","Rarely had enough food","Okay","Enough to eat","2",2939
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",1367
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Often not enough to eat","3",1927
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",3150
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","26-35","Female","No formal education","Rarely had enough food","Very Good","Enough to eat","2",2192
+"Yes","41-60","Male","No formal education","Rarely had enough food","Very Good","Often not enough to eat","4",1847
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Very Poor","Enough to eat","3",2743
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2176
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","3",2233
+"Yes","41-60","Female","High School","Sometimes had enough food","Very Poor","Enough to eat","2",2527
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2650
+"Yes","36-40","Female","High School","Rarely had enough food","Very Poor","Enough to eat","2",2193
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2251
+"Yes","36-40","Female","College/University","Rarely had enough food","Okay","Often not enough to eat","2",2377
+"Yes","26-35","Female","High School","Rarely had enough food","Very Poor","Enough to eat","3",2230
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",1232
+"Yes","41-60","Male","High School","Sometimes had enough food","Okay","Enough to eat","3",2612
+"Yes","60+","Male","Primary School","Always had enough food","Very Good","Sometimes not enough to eat","3",1563
+"Yes","26-35","Female","High School","Always had enough food","Okay","Sometimes not enough to eat","2",2665
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","4",2122
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2486
+"Yes","36-40","Male","No formal education","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",1500
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","1",1552
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",2170
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Often not enough to eat","3",2566
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",1193
+"Yes","60+","Male","High School","Rarely had enough food","Very Poor","Enough to eat","3",2744
+"Yes","41-60","Female","No formal education","Sometimes had enough food","Okay","Enough to eat","1",2454
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",1362
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",1476
+"Yes","26-35","Female","High School","Rarely had enough food","Okay","Sometimes not enough to eat","1",2870
+"Yes","41-60","Female","College/University","Sometimes had enough food","Very Good","Often not enough to eat","3",1995
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2131
+"Yes","26-35","Female","High School","Sometimes had enough food","Very Poor","Enough to eat","1",2556
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","1",2396
+"Yes","26-35","Female","High School","Rarely had enough food","Okay","Often not enough to eat","4",1850
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","2",1840
+"Yes","36-40","Male","High School","Sometimes had enough food","Okay","Enough to eat","3",2223
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","3",2467
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1759
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Enough to eat","4",2735
+"Yes","36-40","Female","High School","Rarely had enough food","Very Poor","Enough to eat","2",2404
+"Yes","26-35","Female","High School","Sometimes had enough food","Very Poor","Enough to eat","2",3131
+"Yes","18-25","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2026
+"Yes","41-60","Male","No formal education","Always had enough food","Very Poor","Sometimes not enough to eat","3",2942
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2525
+"Yes","18-25","Male","College/University","Rarely had enough food","Very Good","Enough to eat","3",2692
+"Yes","26-35","Female","No formal education","Rarely had enough food","Very Poor","Enough to eat","2",3068
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",1532
+"Yes","60+","Female","High School","Rarely had enough food","Okay","Often not enough to eat","4",2144
+"Yes","41-60","Male","Primary School","Always had enough food","Very Poor","Enough to eat","3",1934
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",3004
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",1914
+"Yes","36-40","Male","Primary School","Always had enough food","Okay","Often not enough to eat","4",2048
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Good","Enough to eat","1",720
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","2",1750
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",3248
+"Yes","41-60","Female","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","4",2432
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","1",577
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2711
+"Yes","41-60","Male","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","3",1758
+"Yes","36-40","Male","No formal education","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2043
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","4",2206
+"Yes","60+","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2028
+"Yes","41-60","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2258
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",1363
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",1795
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2734
+"Yes","26-35","Female","High School","Rarely had enough food","Very Good","Often not enough to eat","4",2274
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",1404
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Often not enough to eat","2",2650
+"Yes","41-60","Female","High School","Sometimes had enough food","Very Good","Enough to eat","2",1969
+"Yes","26-35","Male","High School","Rarely had enough food","Okay","Enough to eat","3",2365
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","2",2545
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",1567
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","2",2684
+"Yes","36-40","Female","No formal education","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2358
+"Yes","26-35","Female","High School","Always had enough food","Very Poor","Enough to eat","3",3128
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",1094
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","1",1737
+"Yes","41-60","Male","High School","Rarely had enough food","Very Good","Enough to eat","2",3296
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Enough to eat","3",1963
+"Yes","60+","Male","High School","Sometimes had enough food","Very Poor","Enough to eat","3",2237
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","3",1841
+"Yes","60+","Male","Primary School","Always had enough food","Very Good","Enough to eat","4",1916
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2807
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Often not enough to eat","3",2839
+"Yes","60+","Male","College/University","Sometimes had enough food","Very Poor","Enough to eat","2",1560
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","1",2452
+"Yes","36-40","Female","No formal education","Rarely had enough food","Okay","Often not enough to eat","2",2429
+"Yes","18-25","Male","Primary School","Always had enough food","Very Poor","Enough to eat","2",1211
+"Yes","36-40","Female","No formal education","Rarely had enough food","Very Good","Often not enough to eat","3",2773
+"Yes","41-60","Female","College/University","Rarely had enough food","Okay","Often not enough to eat","4",1870
+"Yes","41-60","Female","No formal education","Always had enough food","Very Good","Enough to eat","2",2256
+"Yes","60+","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",1585
+"Yes","36-40","Male","College/University","Always had enough food","Okay","Enough to eat","3",2799
+"Yes","41-60","Male","High School","Rarely had enough food","Okay","Often not enough to eat","2",1687
+"Yes","60+","Female","High School","Rarely had enough food","Okay","Often not enough to eat","3",4454
+"Yes","18-25","Female","High School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",3485
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","4",3289
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",1677
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2239
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","3",2208
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",2359
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",2155
+"Yes","18-25","Female","Primary School","Always had enough food","Very Poor","Enough to eat","2",1864
+"Yes","36-40","Female","No formal education","Rarely had enough food","Very Poor","Enough to eat","3",3226
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",2345
+"Yes","36-40","Female","No formal education","Rarely had enough food","Okay","Enough to eat","3",2426
+"Yes","41-60","Male","No formal education","Rarely had enough food","Okay","Enough to eat","2",1996
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",2641
+"Yes","60+","Female","High School","Always had enough food","Very Good","Enough to eat","2",1402
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",1986
+"Yes","18-25","Male","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","2",1633
+"Yes","41-60","Male","High School","Sometimes had enough food","Okay","Enough to eat","3",2681
+"Yes","36-40","Male","No formal education","Rarely had enough food","Very Poor","Enough to eat","3",2323
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",1060
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",1286
+"Yes","41-60","Female","No formal education","Sometimes had enough food","Okay","Enough to eat","2",2673
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",1620
+"Yes","36-40","Male","No formal education","Sometimes had enough food","Very Good","Enough to eat","3",2118
+"Yes","26-35","Male","No formal education","Sometimes had enough food","Very Good","Often not enough to eat","3",2287
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","4",2079
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","2",2790
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",1692
+"Yes","36-40","Female","No formal education","Sometimes had enough food","Very Poor","Enough to eat","3",1127
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",1796
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","4",1790
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","3",2001
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",1441
+"Yes","26-35","Male","Primary School","Always had enough food","Very Poor","Enough to eat","3",1815
+"Yes","36-40","Male","High School","Rarely had enough food","Very Good","Enough to eat","2",1943
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",1351
+"Yes","41-60","Female","High School","Sometimes had enough food","Okay","Enough to eat","2",1691
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",2886
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","3",1564
+"Yes","41-60","Male","No formal education","Rarely had enough food","Very Good","Sometimes not enough to eat","2",2229
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",1887
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","4",2407
+"Yes","18-25","Male","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2593
+"Yes","60+","Male","College/University","Rarely had enough food","Okay","Enough to eat","3",2281
+"Yes","26-35","Male","High School","Sometimes had enough food","Very Good","Often not enough to eat","3",1266
+"Yes","41-60","Male","No formal education","Rarely had enough food","Okay","Often not enough to eat","4",2148
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Good","Enough to eat","3",1839
+"Yes","36-40","Male","Primary School","Always had enough food","Very Good","Enough to eat","2",3755
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2977
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","18-25","Male","College/University","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2645
+"Yes","60+","Female","High School","Sometimes had enough food","Very Good","Enough to eat","3",2033
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",2217
+"Yes","18-25","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",1961
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",839
+"Yes","41-60","Female","High School","Rarely had enough food","Okay","Enough to eat","3",2202
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","4",2131
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",2802
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","3",2352
+"Yes","26-35","Female","No formal education","Always had enough food","Very Poor","Enough to eat","3",1300
+"Yes","60+","Female","High School","Always had enough food","Okay","Enough to eat","3",2317
+"Yes","36-40","Female","No formal education","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",2324
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","2",1684
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2445
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",2153
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",1879
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Okay","Often not enough to eat","3",2778
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Good","Enough to eat","4",2357
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",1544
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",2245
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Good","Enough to eat","3",2702
+"Yes","60+","Female","Primary School","Sometimes had enough food","Very Good","Enough to eat","2",1910
+"Yes","36-40","Female","No formal education","Rarely had enough food","Okay","Sometimes not enough to eat","3",1701
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","4",2873
+"Yes","26-35","Male","College/University","Always had enough food","Okay","Enough to eat","2",2279
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",2048
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",1727
+"Yes","41-60","Male","High School","Rarely had enough food","Very Good","Enough to eat","4",1659
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2144
+"Yes","60+","Male","Primary School","Sometimes had enough food","Very Poor","Enough to eat","3",1132
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2421
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","3",2817
+"Yes","36-40","Female","No formal education","Rarely had enough food","Okay","Enough to eat","4",1445
+"Yes","18-25","Male","No formal education","Always had enough food","Very Good","Enough to eat","3",2094
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Very Poor","Often not enough to eat","3",2952
+"Yes","36-40","Female","High School","Rarely had enough food","Okay","Enough to eat","1",1414
+"Yes","60+","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",1854
+"Yes","60+","Female","High School","Rarely had enough food","Very Good","Often not enough to eat","3",2084
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2670
+"Yes","18-25","Male","No formal education","Sometimes had enough food","Okay","Enough to eat","3",2127
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","3",2862
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","4",2590
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","2",2476
+"Yes","36-40","Female","High School","Always had enough food","Very Good","Sometimes not enough to eat","3",2904
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Poor","Enough to eat","2",2466
+"Yes","18-25","Female","Primary School","Always had enough food","Very Poor","Sometimes not enough to eat","2",1908
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","1",2989
+"Yes","60+","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2794
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2423
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","4",1863
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","2",2404
+"Yes","41-60","Male","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","2",1574
+"Yes","26-35","Male","No formal education","Rarely had enough food","Okay","Sometimes not enough to eat","2",2357
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",2195
+"Yes","60+","Male","Primary School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",1592
+"Yes","26-35","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",2610
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","2",1701
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",2643
+"Yes","41-60","Female","High School","Always had enough food","Okay","Enough to eat","4",1743
+"Yes","41-60","Female","Primary School","Rarely had enough food","Very Poor","Enough to eat","3",2625
+"Yes","36-40","Male","High School","Rarely had enough food","Very Poor","Often not enough to eat","1",1124
+"Yes","26-35","Female","College/University","Always had enough food","Okay","Often not enough to eat","2",1483
+"Yes","36-40","Male","Primary School","Always had enough food","Okay","Often not enough to eat","3",1551
+"Yes","60+","Female","High School","Rarely had enough food","Okay","Often not enough to eat","4",2809
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",2519
+"Yes","36-40","Female","High School","Rarely had enough food","Very Good","Sometimes not enough to eat","2",2033
+"Yes","18-25","Male","No formal education","Rarely had enough food","Very Good","Enough to eat","2",2057
+"Yes","36-40","Female","High School","Rarely had enough food","Okay","Often not enough to eat","2",1449
+"Yes","26-35","Female","No formal education","Sometimes had enough food","Very Poor","Enough to eat","3",2874
+"Yes","36-40","Female","High School","Rarely had enough food","Very Good","Sometimes not enough to eat","1",2757
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","4",1737
+"Yes","18-25","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","4",2233
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","26-35","Female","Primary School","Sometimes had enough food","Okay","Enough to eat","2",2005
+"Yes","26-35","Male","High School","Sometimes had enough food","Very Good","Enough to eat","3",1887
+"Yes","36-40","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","3",2358
+"Yes","36-40","Male","No formal education","Rarely had enough food","Very Poor","Sometimes not enough to eat","2",2168
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2296
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Poor","Enough to eat","4",1687
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2568
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","4",1940
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","3",2415
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","3",2364
+"Yes","26-35","Male","High School","Sometimes had enough food","Very Poor","Enough to eat","3",2419
+"Yes","18-25","Female","Primary School","Always had enough food","Okay","Often not enough to eat","1",2699
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","3",1852
+"Yes","60+","Male","No formal education","Rarely had enough food","Very Poor","Enough to eat","2",2665
+"Yes","18-25","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","1",1974
+"Yes","18-25","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","2",1372
+"Yes","18-25","Female","No formal education","Sometimes had enough food","Okay","Enough to eat","4",1839
+"Yes","26-35","Male","High School","Sometimes had enough food","Okay","Sometimes not enough to eat","2",1858
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","41-60","Female","College/University","Rarely had enough food","Very Good","Enough to eat","2",1775
+"Yes","26-35","Male","No formal education","Rarely had enough food","Okay","Enough to eat","3",1718
+"Yes","18-25","Male","High School","Rarely had enough food","Okay","Enough to eat","3",2830
+"Yes","60+","Male","Primary School","Sometimes had enough food","Okay","Enough to eat","2",2747
+"Yes","18-25","Female","High School","Rarely had enough food","Okay","Enough to eat","1",2342
+"Yes","18-25","Female","High School","Rarely had enough food","Okay","Enough to eat","2",2179
+"Yes","18-25","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","3",2962
+"Yes","18-25","Female","No formal education","Rarely had enough food","Okay","Sometimes not enough to eat","3",1989
+"Yes","60+","Female","High School","Rarely had enough food","Very Poor","Often not enough to eat","2",3116
+"Yes","41-60","Female","Primary School","Always had enough food","Okay","Enough to eat","2",2295
+"Yes","60+","Female","Primary School","Always had enough food","Very Poor","Enough to eat","1",2109
+"Yes","36-40","Female","College/University","Rarely had enough food","Okay","Enough to eat","2",1813
+"Yes","41-60","Male","No formal education","Rarely had enough food","Very Poor","Enough to eat","4",2255
+"Yes","18-25","Male","No formal education","Sometimes had enough food","Very Poor","Sometimes not enough to eat","1",3820
+"Yes","41-60","Male","College/University","Sometimes had enough food","Very Good","Often not enough to eat","2",1816
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Sometimes not enough to eat","3",1207
+"Yes","41-60","Female","Primary School","Sometimes had enough food","Very Good","Often not enough to eat","2",2432
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","2",2477
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2618
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2608
+"Yes","41-60","Female","Primary School","Rarely had enough food","Okay","Sometimes not enough to eat","2",2533
+"Yes","36-40","Female","Primary School","Sometimes had enough food","Okay","Sometimes not enough to eat","4",2878
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","4",1983
+"Yes","18-25","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","3",2783
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","2",1759
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","3",2188
+"Yes","60+","Female","Primary School","Rarely had enough food","Okay","Enough to eat","1",1725
+"Yes","36-40","Female","Primary School","Rarely had enough food","Okay","Enough to eat","4",1756
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Often not enough to eat","2",2225
+"Yes","26-35","Male","Primary School","Rarely had enough food","Okay","Enough to eat","2",2026
+"Yes","36-40","Female","Primary School","Always had enough food","Okay","Enough to eat","1",2624
+"Yes","36-40","Female","No formal education","Sometimes had enough food","Very Good","Sometimes not enough to eat","2",2003
+"Yes","60+","Female","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","4",2232
+"Yes","36-40","Female","Primary School","Rarely had enough food","Very Good","Often not enough to eat","2",2746
+"Yes","41-60","Male","Primary School","Rarely had enough food","Very Poor","Often not enough to eat","3",1667
+"Yes","26-35","Male","Primary School","Sometimes had enough food","Okay","Often not enough to eat","1",3217
+"Yes","36-40","Male","Primary School","Rarely had enough food","Okay","Enough to eat","3",2373
+"No",NA,NA,NA,NA,NA,NA,NA,NA
+"Yes","18-25","Female","Primary School","Rarely had enough food","Okay","Often not enough to eat","4",1986
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","3",1916
+"Yes","36-40","Male","Primary School","Sometimes had enough food","Very Poor","Sometimes not enough to eat","2",1684
+"Yes","41-60","Female","High School","Rarely had enough food","Okay","Often not enough to eat","4",1632
+"Yes","26-35","Male","Primary School","Rarely had enough food","Very Good","Enough to eat","4",1821
+"Yes","26-35","Female","Primary School","Rarely had enough food","Very Good","Enough to eat","2",2558

@@ -1,0 +1,361 @@
+---
+title: "Factors: Recoding Variables"
+subtitle: "Dealing with Categorical Data"
+---
+
+::::: hero
+::: kicker
+FACTORS · CATEGORIES · RECODING
+:::
+
+::: hero-heading
+Turn Values into Meaning
+:::
+
+<p>A useful analysis often starts by making variables easier to interpret. Practice creating categories, recoding responses, renaming factor levels, and putting categories in a meaningful order.</p>
+:::::
+
+::: {.callout-note title="Learning objectives"}
+By the end of this lesson, you should be able to:
+
+1.  Understand how factors work in `R`.
+2.  Create a binary variable from a numeric variable using `if_else()`.
+3.  Create several categories from a numeric variable using `case_when()`.
+4.  Convert a variable into a factor using `factor()`.
+5.  Rename factor levels using `fct_recode()`.
+6.  Put factor levels in a specific order using `fct_relevel()`.
+:::
+
+## Factors in R
+
+A **factor** is how R represents categorical data. Examples include education level, satisfaction ratings, or categories such as low, medium, and high. When working with categorical variables, we often need to rename categories, combine them, or put them in a meaningful order. Fortunately, the `tidyverse` makes this relatively easy!
+
+Factors have **levels**: the possible categories of a variable. R stores factors using underlying integer codes (starting at 1), but displays their category names. The order of the levels matters, especially when making tables and graphs.
+
+## Learning Objectives
+
+By the end of this lecture, you should be comfortable deciding which function fits the situation:
+
+| Goal                                      | Function         |
+|-------------------------------------------|------------------|
+| Create two groups from a numeric variable | `if_else()`      |
+| Create several groups using conditions    | `case_when()`    |
+| Convert a variable into a factor          | `factor()`       |
+| Rename factor levels                      | `fct_recode()`   |
+| Put factor levels in a specific order     | `fct_relevel()`  |
+| Combine existing factor levels            | `fct_collapse()` |
+| Check the number in each category         | `count()`        |
+
+## Getting Started
+
+We will use the `diamonds` dataset that comes with the `ggplot2` package (included in the `tidyverse`). This dataset contains information about diamonds, including their price, weight (`carat`), cut, color, and clarity.
+
+```{r}
+library(tidyverse)
+
+diamonds_data <- diamonds
+
+#---Take a peek at our data
+glimpse(diamonds_data)
+```
+
+<br>
+
+- Let's start by looking at the `cut` variable. This describes the quality of a diamond's cut.
+
+```{r}
+#---Count the number of diamonds in each category (base R)
+table(diamonds_data$cut) 
+
+#---Count the number of diamonds in each category (tidyverse)
+diamonds_data %>%
+  count(cut)
+
+#---Look at the factor levels directly
+levels(diamonds_data$cut)
+
+#---what type of variable is cut?
+class(diamonds_data$cut)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Take the `diamonds_data` dataset, count how many diamonds belong to each `cut` category, and display the results."
+
+In `count(cut)`, `cut` is the variable we want to summarize.
+:::
+
+Notice that `cut` is already a factor, with its levels ordered from Fair to Ideal. Not every categorical variable will arrive in the order you want, so it is important to check!
+
+## Situation 1: Create a Binary Variable
+
+Sometimes we want to take a continuous (numeric) variable and create two groups. We can do this with `if_else()`: when the condition is true, R uses the first value; otherwise, it uses the second.
+
+- Let's create a variable identifying diamonds that cost **less than \$1,000**.
+
+```{r}
+#---Create a new binary variable
+diamonds_data <- diamonds_data %>%
+  mutate(price_group = if_else(price < 1000,
+                               "Under $1,000",
+                               "$1,000 or more"))
+
+#---Check our work
+diamonds_data %>%
+  count(price_group)
+
+class(diamonds_data$price_group)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Take `diamonds_data`, create a new variable called `price_group`, and label each diamond `Under $1,000` if its price is less than 1,000. Otherwise, label it `$1,000 or more`."
+
+With `if_else()`, read the three arguments as **condition, value if TRUE, value if FALSE**.
+:::
+
+This creates a **character** variable with two categories. If we want it to be a factor, we can use `factor()` and specify the order.
+
+```{r}
+diamonds_data <- diamonds_data %>%
+  mutate(price_group = factor(price_group,
+                              levels = c("Under $1,000", "$1,000 or more")))
+
+class(diamonds_data$price_group)
+levels(diamonds_data$price_group)
+```
+
+- **Quick check:** What would you change if you wanted the cutoff to be \$2,000 instead?
+
+## Situation 2: Create Several Categories
+
+What if we want more than two groups? The `case_when()` function allows us to define multiple conditions.
+
+`case_when()` is a function from the `dplyr` **package** that allows you to create or recode variables based on multiple conditions.
+
+Think of it as an expanded version of `if_else()`. Instead of choosing between two outcomes, you can specify several conditions and assign different values to each.
+
+**How it works:**
+
+1.  R evaluates each condition from top to bottom.
+2.  The first condition that evaluates to `TRUE` determines the assigned value.
+3.  The `~` separates the condition (left) from the assigned value (right).
+4.  `.default` specifies what happens when none of the conditions are met.
+
+**Important:** The order of conditions matters! R uses the first matching condition, even if subsequent conditions are also true.
+
+Let's group diamonds by their price.
+
+```{r}
+diamonds_data <- diamonds_data %>%
+  mutate(price_category = case_when(
+    price < 1000 ~ "Under $1,000",
+    price < 5000 ~ "$1,000–$4,999",
+    TRUE ~ "$5,000 or more"))
+
+#---Check our work
+diamonds_data %>%
+  count(price_category)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Take `diamonds_data` and create `price_category`. If the price is under \$1,000, use the first label. Otherwise, if it is under \$5,000, use the second label. Give all remaining diamonds the third label."
+
+Read each `~` as **"then assign"**. R uses the first matching condition.
+:::
+
+R evaluates the conditions in order. If a diamond costs \$3,000, it fails the first condition but meets the second. `TRUE ~` catches everything that did not match an earlier condition. Here, every diamond has a price, so all observations receive a category.
+
+Notice that `price_category` is a character variable. We will learn how to order categories next.
+
+**Quick check:** Why don't we need to write `price >= 1000 & price < 5000` for the second category?
+
+## Situation 3: Rename Factor Levels
+
+Sometimes the categories in our data are correct, but their names could be clearer. We can use `fct_recode()` to rename factor levels without changing which observations belong to each category.
+
+This function follows the same naming convention as `rename()`, which you may have used to rename variables: **`new_name = old_name`**.
+
+Let's rename two levels of the original `cut` variable.
+
+```{r}
+#---Rename selected factor levels
+diamonds_data <- diamonds_data %>%
+  mutate(cut_renamed = fct_recode(cut,
+                                 "Excellent" = "Ideal",
+                                 "Average" = "Good"))
+#---Check our Work
+#---Before
+levels(diamonds_data$cut)
+
+#---After
+levels(diamonds_data$cut_renamed)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Take the existing `cut` factor and create `cut_renamed`. Change the label `Ideal` to `Excellent` and `Good` to `Average`, leaving the other categories alone."
+
+Remember: `fct_recode()` uses **new label = old label**, just like `rename()`.
+:::
+
+Notice that we only needed to specify the levels we wanted to rename. The other levels remain unchanged, and their original ordering is preserved.
+
+**Quick check:** How would you change `"Fair"` to `"Basic"` as well?
+
+## Situation 4: Put Factor Levels in the Correct Order
+
+This is one of the most common situations, so pay attention! R doesn't always know the order that makes sense to us. It will load in factors variables **alphabetically** by default when loading an Excel file or CSV.
+
+The `fct_relevel()` function lets us choose the order of factor levels. Let's put our new price categories in order from least to most expensive.
+
+```{r}
+diamonds_data <- diamonds_data %>%
+  mutate(price_category = fct_relevel(
+    factor(price_category),
+    "Under $1,000",
+    "$1,000–$4,999",
+    "$5,000 or more"))
+
+#---Check our work
+diamonds_data %>%
+  count(price_category)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Convert `price_category` to a factor, then arrange its levels in the order `Under $1,000`, `$1,000–$4,999`, and `$5,000 or more`."
+
+`fct_relevel()` changes the **order** of categories, not their names or which diamonds belong to them.
+:::
+
+The order is determined by the sequence we specify, from first to last. We used `factor()` because `case_when()` created a character variable, not a factor. If you have a factor that you are releveling, you do not need to call the `factor()` function.
+
+**Quick check:** What would happen if you listed "\$5,000 or more" first?
+
+## Situation 5: Combine Factor Levels
+
+Sometimes a variable has more categories than we need. The `fct_collapse()` function lets us combine existing factor levels into broader groups.
+
+The original `cut` variable has five levels. Let's reduce it to three categories:
+
+- **Lower:** *Fair* and *Good*
+- **Middle:** *Very Good*
+- **Higher:** *Premium* and *Ideal*
+
+```{r}
+diamonds_data <- diamonds_data %>%
+  mutate(cut_group = fct_collapse(cut,
+    "Lower" = c("Fair", "Good"),
+    "Middle" = "Very Good",
+    "Higher" = c("Premium", "Ideal")))
+
+#---Check our work
+diamonds_data %>%
+  count(cut_group)
+
+levels(diamonds_data$cut_group)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Take the five original `cut` categories and combine them into three new groups: `Lower`, `Middle`, and `Higher`."
+
+In `fct_collapse()`, the name on the left of `=` is the **new group**; the names on the right are the **original levels** being combined.
+:::
+
+Let's explicitly put these groups in order, too.
+
+```{r}
+diamonds_data <- diamonds_data %>%
+  mutate(cut_group = fct_relevel(cut_group,
+                                 "Lower", "Middle", "Higher"))
+
+levels(diamonds_data$cut_group)
+```
+
+**Quick check:** If we wanted only two cut categories, which original levels would you combine? There is no single correct answer, but you should be able to explain your choice.
+
+## One Final Check
+
+Whenever you recode a variable, **check your work**. At a minimum, look at the counts and, when working with factors, the order of the levels.
+
+```{r}
+#---Compare the original and new categories
+diamonds_data %>%
+  count(cut, cut_group)
+
+#---Check the levels
+levels(diamonds_data$cut_group)
+```
+
+::: {.callout-tip title="Read this as..."}
+"Count diamonds for each combination of their original `cut` and new `cut_group` categories so we can verify that the recoding worked as intended."
+:::
+
+The original variable is still available, so we can compare it with the new one. This is one reason I like creating new variables instead of overwriting the originals.
+
+## Your Turn to Practice
+
+Copy the tasks into an R Script and put your skills to the test.
+
+```{r}
+# ============================================================
+# FACTORS IN THE TIDYVERSE : STUDENT
+# Work through the tasks in order in your R Project.
+# You need to load the tidyverse package to complete the tasks.
+# ============================================================
+
+library(tidyverse)
+
+# These tasks are designed to help you practice the skills from
+# our lecture. They are not graded, and there is nothing to submit.
+# Work through each task and check your results as you go.
+# Keep the original variables when creating new categories.
+
+# We will use the same diamonds dataset from the lecture.
+diamonds_data <- diamonds
+
+# TASK 1: Get oriented
+# Use count() to examine the original clarity categories.
+# Use levels() to examine their order.
+
+
+# TASK 2: Two groups with if_else()
+# Create carat_group: "Under 1 carat" when carat < 1,
+# and "1 carat or more" otherwise.
+# Use count() to check your new variable.
+
+
+# TASK 3: Several groups with case_when()
+# Create carat_category using these groups:
+#   carat < 0.5          -> "Small"
+#   0.5 <= carat < 1    -> "Medium"
+#   carat >= 1          -> "Large"
+# Remember: case_when() checks conditions from top to bottom.
+# Use count() to check your results.
+
+
+# TASK 4: Make a factor and order its levels
+# Convert carat_category to a factor and use fct_relevel()
+# to put the levels in this order: Small, Medium, Large.
+# Use levels() to verify the order.
+
+
+# TASK 5: Rename factor levels with fct_recode()
+# Create a NEW variable, cut_labels, based on cut.
+# Rename "Fair" to "Basic" and "Ideal" to "Excellent".
+# Leave the other categories unchanged.
+# Use count() and levels() to check your work.
+
+
+# TASK 6: Combine levels with fct_collapse()
+# Create a NEW variable, cut_two_groups, based on cut:
+#   "Standard" = Fair, Good, Very Good
+#   "Premium"  = Premium, Ideal
+# Use count(cut, cut_two_groups) to confirm the mapping.
+# Then use levels() to inspect the new factor.
+
+
+# FINAL CHECK
+# How many rows are in diamonds_data?
+# Did any of your recoding steps change the number of rows?
+# Why is it helpful to keep the original cut variable?
+
+
+```
