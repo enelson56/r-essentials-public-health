@@ -69,6 +69,7 @@ format:
     code-copy: true
     code-fold: false
     number-sections: true
+    link-external-newwindow: true
 
 execute:
   warning: false

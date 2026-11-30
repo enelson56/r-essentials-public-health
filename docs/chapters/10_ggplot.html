@@ -1131,6 +1131,11 @@ $ avg_calories_per_day &lt;int&gt; 1913, 2503, 2148, 1955, 1614, 2390, 1206, 320
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
