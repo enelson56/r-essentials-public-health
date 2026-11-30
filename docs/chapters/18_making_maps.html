@@ -615,7 +615,7 @@ GEOGCRS["NAD83",
 </section>
 <section id="merging-sf-objects-with-census-data" class="level2" data-number="18.5">
 <h2 data-number="18.5" class="anchored" data-anchor-id="merging-sf-objects-with-census-data"><span class="header-section-number">18.5</span> Merging <code>sf</code> objects with Census Data</h2>
-<p>There are several packages for pulling census data. However, they require unique API keys for each user. To shortcut the process, I have prepared a CSV file with county-level data for Utah. You can download it <a href="..chapters/data/census_data.csv" download="census_data.csv">here</a>. Place the census data in your project file.</p>
+<p>There are several packages for pulling census data. However, they require unique API keys for each user. To shortcut the process, I have prepared a CSV file with county-level data for Utah. You can download it <a href="..data/census_data.csv" download="census_data.csv">here</a>. Place the census data in your project file.</p>
 <p>Let’s look at the census data:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>census <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"data/census_data.csv"</span>, <span class="at">stringsAsFactors =</span> <span class="cn">TRUE</span>)</span>
