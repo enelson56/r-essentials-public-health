@@ -77,3 +77,60 @@ h1 { border-bottom:2px solid #e4eaf0; padding-bottom:.35rem; }
   .home-title-banner { padding: 1.4rem 1rem; }
   .home-title-heading { font-size: 1.85rem; }
 }
+
+
+
+/* =====================================
+   Custom Download Buttons - Raspberry
+   ===================================== */
+
+.btn-download {
+  display: inline-block;
+  background-color: #A32653;
+  color: #FFFFFF !important;
+  border: 1px solid #A32653;
+  border-radius: 6px;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease;
+}
+
+/* Hover: darker raspberry */
+.btn-download:hover {
+  background-color: #811D42;
+  border-color: #811D42;
+  color: #FFFFFF !important;
+  text-decoration: none;
+}
+
+/* Keep visited links white */
+.btn-download:visited {
+  color: #FFFFFF !important;
+}
+
+/* Keyboard accessibility */
+.btn-download:focus-visible {
+  outline: 3px solid #246B80;
+  outline-offset: 3px;
+}
+
+/* Active/pressed state */
+.btn-download:active {
+  background-color: #681735;
+  border-color: #681735;
+  color: #FFFFFF !important;
+}
+
+/* Download icon spacing */
+.btn-download .bi {
+  margin-right: 0.4rem;
+  vertical-align: -0.05em;
+}
+
+/* Optional smaller buttons */
+.btn-download-sm {
+  padding: 0.3rem 0.65rem;
+  font-size: 0.875rem;
+}
