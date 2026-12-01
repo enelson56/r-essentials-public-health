@@ -1,0 +1,48 @@
+---
+title: "RStudio Quick Reference Guides"
+number-sections: false
+---
+
+These quick reference guides provide a convenient summary of
+essential `R` and `RStudio` commands introduced throughout this book.
+
+Both guides are designed for printing or keeping open alongside
+`RStudio` while working through lessons and assignments.
+
+## Health Promotion Quick Reference 
+
+**Covers Chapters 1–12**
+
+This guide focuses on foundational `R` programming, importing
+and managing data, recoding variables, descriptive statistics,
+summary tables, data visualization, and saving plots.
+
+[📄 Download Health Promotion Quick Reference (PDF)](../resources/RStudio_Quick_Reference_Health_Promotion.pdf){.btn-download .btn-download-sm download="RStudio_Quick_Reference_Health_Promotion.pdf"}
+
+## Epidemiology Quick Reference
+
+**Covers Chapters 1–15**
+
+This expanded guide includes the foundational material
+above, along with epidemic curves, confidence intervals,
+2×2 tables, measures of association, and diagnostic testing.
+
+[📄 Download Epidemiology Quick Reference (PDF)](../resources/RStudio_Quick_Reference_Epidemiology.pdf){.btn-download .btn-download-sm download="RStudio_Quick_Reference_Epidemiology.pdf"}
+
+## Want to Review the Material?
+
+For more detailed explanations and examples, revisit:
+
+- [Data Management](../chapters/06_tidyverse_management.qmd)
+- [Summary Tables](../chapters/09_summary_tables.qmd)
+- [Plotting in R](../chapters/10_ggplot.qmd)
+- [Epidemic Curves and Confidence Intervals](../chapters/14_epi_curves.qmd)
+- [2×2 Tables and Measures of Association](../chapters/15_2x2_tables.qmd)
+
+::: {.callout-tip}
+## A Helpful Reminder
+
+These guides are intended as quick references, not substitutes
+for the full lessons. Refer to the corresponding chapters for
+detailed explanations, examples, and interpretation.
+:::
