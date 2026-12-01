@@ -1,0 +1,70 @@
+---
+number-sections: false
+title-block-style: none
+---
+
+::: {.home-landing}
+
+::: {.home-title-banner}
+<div class="home-title-kicker">AN APPLIED GUIDE FOR STUDENTS</div>
+<div class="home-title-heading">R Essentials for Public Health</div>
+<div class="home-title-author">Erik J. Nelson, PhD, MPH</div>
+:::
+
+![](images/john_snow_cover.png){.home-cover-image}
+
+:::
+
+# **Welcome to R Essentials for Public Health!** {#welcome-to-r-essentials-for-public-health .unnumbered}
+
+This online textbook provides a practical, hands-on introduction to using R for data management, analysis, and visualization. This is years of work being collated into one space for easier student access. I hope that this resource serves you well and somehow pays forward the mentoring I have been fortunate to receive.
+
+# About the Author {.unnumbered}
+
+My name is Erik Nelson and I am a public health researcher. I have had academic stops at the University of Minnesota-Twin Cities, Saint Louis University, Indiana University-Bloomington, and now at Brigham Young University. I have been fortunate to work with many talented **students** and **colleagues** on a variety of public health research projects.
+
+My research combines epidemiologic, statistical, and geospatial modeling techniques to identify where and why health disparities occur so that appropriate interventions can be developed to help overcome them. My research utilizes novel online recruitment techniques and Bayesian spatio-temporal models. My main areas of interest include health disparities, sexual health, screening, cancer prevention, environmental lead exposure, and social epidemiology. I have published over 70 peer-reviewed journal articles on a variety of public health issues such as human papillomavirus (HPV), HPV vaccination, lead exposure, violence, substance abuse, air pollution, and cognitive functioning.
+
+You can see my published works here:
+
+- [ResearchGate](https://www.researchgate.net/profile/Erik_Nelson10)
+- [PubMed](https://www.ncbi.nlm.nih.gov/myncbi/erik.nelson.3/bibliography/public/)
+
+# Why I wrote this book {.unnumbered}
+
+*My purpose and philosophy behind this book*
+
+I have benefited from many open-source helpers over the years as I have learned to navigate `R` and `RStudio`. It seemed like it was time for me to put together all of my thoughts and helpers into one space for the next generation. The hope is that I will help you avoid the many mistakes I have made while showing you that **you can do this too!**
+
+My intention is to use this as a teaching resource for my own students, but I hope it can be useful to others as well. I have tried to make this book as accessible as possible, and I welcome feedback on how to improve it. If you have any questions or suggestions, please feel free to reach out to me at [erik_nelson\@byu.edu](mailto:erik_nelson@byu.edu).
+
+# How to Use This Book {.unnumbered}
+
+The chapters combine guided instruction, reproducible code examples, and applied learning activities. The hope is you can identify patterns, learn the basics, and get to where you can communicate with artificial intelligence (AI) to speed up your processes. The intention is that you first go through the friction of learning the R coding language, and then unleash the power of AI help ***AFTER*** you have put in the effort. This will allow you to unlock the capabilities of R.
+
+Each chapter contains:
+
+- Learning objectives
+- Explanations and examples
+- Guided lecture tasks
+- Opportunities for independent practice
+- Many chapters also have "optional exercises" to reinforce the material covered in class and let you practice on your own
+
+# Disclosures {.unnumbered}
+
+The words herein and examples are from the mind and experience of the author, and are not intended to be taken as the law. My goal has been and always be to make it easier for the next generation of public health professionals to learn and apply the principles of health promotion, epidemiology, biostatistics, and data science in their work. The book is designed to be a practical guide for students, researchers, and practitioners who want to improve their skills in data analysis and interpretation.
+
+The contents of this book are meant to be shared and used freely, but please give credit to the author when using any of the material. If you find any errors or have suggestions for improvement, please feel free to contact me at [erik_nelson\@byu.edu](mailto:erik_nelson@byu.edu).
+
+## AI Use Disclosure {.unnumbered}
+
+This is a book created from markdown and executable code. I used AI to help me with some formatting and beautification as I prepared my notes for this Quarto Book publication.
+
+- **AI tool used:** ChatGPT (OpenAI)
+- **Purpose:** I used AI to help develop code for styling the output and callout boxes, as well as to help with spelling conventions.
+- **My contributions:** These are my notes and thoughts collated together.
+- **Date of AI use:** 11/23/2026
+
+## Funding Disclosure {.unnumbered}
+
+I did not receive any funds or compensation for writing this book and do not have any competing interests to declare.
