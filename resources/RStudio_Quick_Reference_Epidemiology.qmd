@@ -1,0 +1,393 @@
+---
+title: "**RStudio Quick Reference Guide**"
+subtitle: "Epidemiology | Chapters 1–15"
+author: "Erik J. Nelson, PhD, MPH"
+date: today
+date-format: "[Updated:] MMMM D, YYYY"
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    fontsize: 10pt
+    geometry:
+      - landscape
+      - margin=0.45in
+    colorlinks: true
+    code-overflow: wrap
+    code-line-numbers: false
+    code-block-bg: "#F1F4F8"
+    include-in-header:
+      text: |
+        \usepackage{multicol}
+        \usepackage{xcolor}
+        \usepackage[explicit]{titlesec}
+        \definecolor{headerbg}{HTML}{002E5D}
+        \definecolor{headertext}{HTML}{FFFFFF}
+        \titleformat{\section}[block]
+          {\normalfont\bfseries\large}
+          {}{0pt}
+          {\colorbox{headerbg}{%
+            \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+              \color{headertext}\strut#1\strut}}}
+        \titlespacing*{\section}{0pt}{9pt}{6pt}
+        \setlength{\columnsep}{0.25in}
+        \setlength{\columnseprule}{0pt}
+        \usepackage{fvextra}
+        \fvset{breaklines=true,breakanywhere=true}
+        \usepackage{etoolbox}
+        \AtBeginEnvironment{Shaded}{\footnotesize}
+        \setlength{\parindent}{0pt}
+        \setlength{\parskip}{3pt}
+    include-before-body:
+      text: |
+        \raggedcolumns
+        \begin{multicols*}{3}
+    include-after-body:
+      text: |
+        \end{multicols*}
+execute:
+  echo: true
+  eval: false
+---
+
+
+# RStudio Keyboard Shortcuts
+
+**Windows/Linux:** Ctrl + Enter (run); Ctrl + Shift + M (pipe); Ctrl + Shift + C (comment); Ctrl + 1 (Source); Ctrl + 2 (Console); Ctrl + Shift + F10 (restart R).
+
+*macOS: substitute Cmd for Ctrl for many shortcuts.*
+
+# Workflow & Troubleshooting
+
+**Start an R Project**; keep data and scripts in the project folder. Run code from top to bottom.
+
+- **Object not found:** check spelling and run its creation/import code.
+- **Function not found:** load the package or use `pkg::function()`.
+- **Unexpected NA:** inspect missing values; use `na.rm = TRUE` when appropriate.
+- **Syntax error:** check commas, quotes, parentheses and capitalization.
+
+# R Syntax & Objects
+
+```{r}
+x <- 2 + 2      # assign an object
+dt$age          # select one column
+class(dt$age)   # variable class
+?mean           # function help
+# comment; %>% tidyverse pipe
+# |> base R pipe; :: package function
+```
+
+```{=latex}
+\columnbreak
+```
+
+# Packages
+
+```{r}
+install.packages("tidyverse") # once
+library(tidyverse)          # session
+psych::describe(dt$age)    # direct call
+```
+
+
+# Importing & Inspecting Data
+
+```{r}
+dt <- read.csv("data/file.csv",
+               stringsAsFactors = TRUE)
+library(readxl)
+dt <- read_excel("data/file.xlsx")
+load("data/file.RData")
+head(dt); glimpse(dt); summary(dt)
+View(dt); names(dt); str(dt)
+dim(dt); nrow(dt); ncol(dt)
+```
+
+# Data Wrangling: dplyr
+
+```{r}
+dt %>% filter(age >= 18, sex == "F")
+dt %>% select(age, sex)
+dt %>% rename(age_years = age)
+dt %>% arrange(desc(age))
+dt %>% mutate(age2 = age * 2)
+dt %>% group_by(sex) %>%
+  summarise(n = n(),
+            mean_age = mean(age, na.rm = TRUE))
+```
+
+# Recoding Variables & Factors
+
+```{r}
+dt <- dt %>% mutate(
+  adult = if_else(age >= 18, "Yes", "No"),
+  age_group = case_when(
+    age < 18 ~ "Under 18",
+    age < 65 ~ "18-64",
+    TRUE ~ "65+"))
+class(dt$sex); levels(dt$sex)
+# forcats (loaded with tidyverse)
+dt <- dt %>% mutate(
+  sex = fct_recode(sex, "Female" = "F"),
+  sex = fct_relevel(sex, "Female"))
+# fct_collapse() combines factor levels
+```
+
+# Missing Data
+
+```{r}
+anyNA(dt)                  # any NA?
+colSums(is.na(dt))        # by column
+mean(dt$age, na.rm = TRUE)
+dt %>% filter(!is.na(age))
+dt %>% drop_na(age, sex) # selected vars
+# drop_na() without columns removes
+# rows missing ANY variable
+```
+
+```{=latex}
+\end{multicols*}
+\clearpage
+\begin{multicols*}{3}
+```
+
+# Frequencies & Descriptive Statistics
+
+```{r}
+table(dt$sex)
+round(prop.table(table(dt$sex))*100, 1)
+table(dt$sex, dt$group)
+dt %>% count(sex)
+mean(dt$age, na.rm = TRUE)
+sd(dt$age, na.rm = TRUE)
+median(dt$age, na.rm = TRUE)
+psych::describe(dt$age)
+```
+
+
+# Summary Tables: gtsummary
+
+```{r}
+library(gtsummary)
+dt %>% tbl_summary()
+dt %>% tbl_summary(by = sex,
+  include = c(age, group)) %>%
+  add_overall() %>% add_p()
+dt %>% tbl_summary(
+  statistic = all_continuous() ~
+    "{mean} ({sd})")
+dt %>% tbl_summary() %>% add_ci()
+```
+
+# Formatting gtsummary
+
+```{r}
+t1 <- dt %>% tbl_summary(
+  label = list(age ~ "Age (years)"))
+t1 %>% bold_labels()
+show_header_names(t1)
+# add a header only if needed:
+t1 %>% modify_header(label = "**Variable**")
+```
+
+# ggplot2: Core Grammar
+
+```{r}
+library(ggplot2)
+p <- ggplot(dt, aes(x = sex)) +
+  geom_bar() +
+  labs(title = "By sex", x = "Sex",
+       y = "Count") +
+  theme_classic(base_size = 15)
+p
+# common geoms: geom_col(),
+# geom_histogram(), geom_boxplot(),
+# geom_point(), geom_line()
+```
+
+# ggplot2: Customization
+
+```{r}
+p + theme(legend.position = "bottom")
+p + coord_flip()
+p + facet_wrap(~ group)
+p + theme(axis.text.x =
+  element_text(angle = 45, hjust = 1))
+# map fill within aes() for groups:
+ggplot(dt, aes(x = sex, fill = group)) +
+  geom_bar(position = "dodge")
+```
+
+# Likert Tables & Plots
+
+```{r}
+library(gtsummary)
+library(likert)
+# items should be ordered factors
+items <- dt %>% select(item1, item2, item3)
+items %>% tbl_likert()
+l1 <- likert(items)
+plot(l1, type = "bar")
+# also: type = "heat" or "density"
+```
+
+# Saving Plots with ggsave()
+
+```{r}
+dir.create("Plot_Exports",
+           showWarnings = FALSE)
+ggsave("Plot_Exports/plot.png",
+       plot = p, width = 10, height = 7,
+       units = "in", dpi = 300)
+ggsave("Plot_Exports/plot.jpg",
+       plot = p, width = 10, height = 7,
+       units = "in", dpi = 300)
+ggsave("Plot_Exports/plot.pdf",
+       plot = p, width = 10, height = 7,
+       units = "in")
+```
+
+# Confidence Intervals: epiR
+
+```{r}
+library(epiR)
+# births = events; population = denominator
+counts <- vital %>%
+  select(births, population) %>%
+  as.matrix()
+ci <- epi.conf(counts, ctype = "prevalence",
+               method = "exact", N = 1000,
+               design = 1, conf.level = 0.95)
+head(ci)
+```
+
+# Plotting Confidence Intervals
+
+```{r}
+# data includes est, lower, upper
+# and a state factor
+ggplot(vital, aes(x = state, y = est)) +
+  geom_errorbar(aes(ymin = lower,
+                    ymax = upper),
+                width = 0.35) +
+  geom_point() +
+  coord_flip() +
+  theme_classic(base_size = 15)
+```
+
+# Dates & Epidemic Curves
+
+```{r}
+library(lubridate)
+j <- read.csv("data/jaundice.csv",
+              stringsAsFactors = TRUE)
+j$onset <- mdy(j$Onset_Date)
+# one bar per day of onset
+ggplot(j, aes(x = onset)) +
+  geom_histogram(binwidth = 1,
+                 fill = "#246B80",
+                 color = "white") +
+  labs(x = "Date of Onset",
+       y = "Number of Cases") +
+  theme_classic(base_size = 15)
+# compare groups:
+# + facet_wrap(~ Sex)
+```
+
+```{=latex}
+\end{multicols*}
+\clearpage
+\begin{multicols*}{3}
+```
+
+# Build a 2x2 Table
+
+Rows are **exposure** (exposed, unexposed); columns are **outcome** (disease, no disease).
+
+```{r}
+t1 <- as.table(rbind(c(84, 43),
+                     c(10, 92)))
+dimnames(t1) <- list(
+  Exposure = c("Exposed", "Unexposed"),
+  Outcome = c("Disease", "No disease"))
+t1
+addmargins(t1)
+# From individual-level data:
+# table(dt$exposure, dt$disease)
+```
+
+# Measures of Association: epiR
+
+```{r}
+library(epiR)
+# cohort: risk ratio, risk difference, etc.
+epi.2by2(t1, method = "cohort.count",
+         outcome = "as.columns",
+         conf.level = 0.95)
+# case-control: odds ratio
+epi.2by2(t1, method = "case.control",
+         outcome = "as.columns")
+# cross-sectional: prevalence measures
+epi.2by2(t1, method = "cross.sectional",
+         outcome = "as.columns")
+```
+
+# Quick 2x2 Interpretation
+
+**2x2 table layout (rows = exposure):**
+
+```text
+             Disease +   Disease -
+Exposed          a           b
+Unexposed        c           d
+```
+
+**Risk ratio:** `(a/(a+b))/(c/(c+d))`  
+**Odds ratio:** `(a*d)/(b*c)`
+
+Always verify **row/column orientation** and the reference category before interpreting results.
+
+```{=latex}
+\columnbreak
+```
+
+# Diagnostic Test Performance
+
+```{r}
+# Ensure test status and disease status
+# are correctly arranged in the 2x2 table
+epi.tests(t1, conf.level = 0.95)
+# Sensitivity, specificity, PPV, NPV
+```
+
+# Stratified 2x2 Analysis
+
+```{r}
+# One 2x2 table for each age stratum
+s1 <- as.table(rbind(c(1097, 828),
+                     c(881, 602)))
+s2 <- as.table(rbind(c(1854, 420),
+                     c(368, 568)))
+# combine into 2x2xK array
+age_tab <- array(c(s1, s2), dim = c(2, 2, 2))
+epi.2by2(age_tab, method = "cohort.count",
+         outcome = "as.columns")
+```
+
+# Measures with DescTools
+
+```{r}
+library(DescTools)
+OddsRatio(t1, conf.level = 0.95)
+RelRisk(t1, conf.level = 0.95)
+# Exploratory table displays:
+PlotMosaic(t1)
+```
+
+# Epidemiology Reminders
+
+- **Cohort:** risk ratio (RR), risk difference (RD).
+- **Case-control:** odds ratio (OR).
+- **Cross-sectional:** prevalence measures.
+- **Diagnostic testing:** sensitivity, specificity, predictive values.
+- **Stratification:** compare stratum-specific measures before considering a pooled estimate.

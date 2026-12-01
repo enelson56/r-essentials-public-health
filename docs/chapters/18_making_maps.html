@@ -381,6 +381,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
       </ul>
   </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Reference Sheets</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/19_quick_references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">RStudio Quick Reference Guides</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
       </ul>
   </li>
     </ul>
@@ -616,7 +633,10 @@ GEOGCRS["NAD83",
 <section id="merging-sf-objects-with-census-data" class="level2" data-number="18.5">
 <h2 data-number="18.5" class="anchored" data-anchor-id="merging-sf-objects-with-census-data"><span class="header-section-number">18.5</span> Merging <code>sf</code> objects with Census Data</h2>
 <p>There are several packages for pulling census data. However, they require unique API keys for each user. To shortcut the process, I have prepared a CSV file with county-level data for Utah.</p>
-<p>Download the <a href="../data/census_data.csv" download="census_data.csv">census_data.csv</a>. Then move the census data into your project folder.</p>
+<ul>
+<li>Download the data: <a href="../data/census_data.csv" class="btn-download btn-download-sm" download="census_data.csv"><i class="bi bi-filetype-csv"></i> census_data.csv</a>.</li>
+<li>Then move the census data into your project folder.</li>
+</ul>
 <p>Let’s look at the census data:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>census <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"data/census_data.csv"</span>, <span class="at">stringsAsFactors =</span> <span class="cn">TRUE</span>)</span>

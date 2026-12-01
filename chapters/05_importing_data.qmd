@@ -29,7 +29,17 @@ So far, we've worked with data that are already available in `R`. In the real wo
 
 By the end, you should be able to import a file, give the resulting data a name, and make sure it loaded correctly.
 
-### Before you start: your R Project
+## Download these files
+
+- [<i class="bi bi-filetype-csv"></i> practice1.csv](../data/practice1.csv){.btn-download .btn-download-sm download="practice1.csv"}
+
+- [<i class="bi bi-filetype-csv"></i> practice_categories.csv](../data/practice_categories.csv){.btn-download .btn-download-sm download="practice_categories.csv"}
+
+- [<i class="bi bi-filetype-xlsx"></i> practice1.xlsx](../data/practice1.xlsx){.btn-download .btn-download-sm download="practice1.xlsx"}
+
+- [<i class="bi bi-download"></i>  practice1.RData](../data/practice1.RData){.btn-download .btn-download-sm download="practice1.RData"}
+
+### Before you start importing: set up your R Project
 
 Open the `R Project` you've been using for class. Put these three files in the **same project folder** as this lecture: `practice1.csv`, `practice1.xlsx`, and `practice1.RData`. We will also use `practice_categories.csv` for a short example about factors.
 
@@ -128,7 +138,7 @@ If an Excel workbook has multiple sheets, you can specify one using `sheet =`, s
 You might notice that our CSV and Excel imports look a little different in the `Console`. That's normal! **A `tibble` is a modern type of data frame**. Both organize data into rows and columns, and both work with the R functions we'll use in this course.
 
 |   | Traditional data frame | Tibble |
-|----|----|----|
+|------------------------|------------------------|------------------------|
 | Common import function | `read.csv()` | `readxl::read_excel()` or `readr::read_csv()` |
 | Console display | Can print the whole dataset | Shows a shorter preview and column types |
 | Works with `dplyr` | Yes | Yes |
@@ -207,12 +217,7 @@ You may also see `save.image()` used to save an entire workspace. **I generally 
 
 ## Your Turn to Practice
 
-Open a new `R script` and try importing and using these datasets:
-
-- [practice1.csv](../data/practice1.csv){download="practice1.csv"}
-- [practice_categories.csv](../data/practice_categories.csv){download="practice_categories.csv"}
-- [practice1.xlsx](../data/practice1.xlsx){download="practice1.xlsx"}
-- [practice1.RData](../data/practice1.RData){download="practice1.RData"}
+Open a new `R script` and try importing and using the datasets from above:
 
 ```{r}
 # ============================================================

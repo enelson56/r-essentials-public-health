@@ -381,6 +381,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
       </ul>
   </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Reference Sheets</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/19_quick_references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">RStudio Quick Reference Guides</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
       </ul>
   </li>
     </ul>
@@ -393,24 +410,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#getting-data-into-r" id="toc-getting-data-into-r" class="nav-link active" data-scroll-target="#getting-data-into-r"><span class="header-section-number">5.1</span> Getting data into R</a>
+  <li><a href="#getting-data-into-r" id="toc-getting-data-into-r" class="nav-link active" data-scroll-target="#getting-data-into-r"><span class="header-section-number">5.1</span> Getting data into R</a></li>
+  <li><a href="#download-these-files" id="toc-download-these-files" class="nav-link" data-scroll-target="#download-these-files"><span class="header-section-number">5.2</span> Download these files</a>
   <ul class="collapse">
-  <li><a href="#before-you-start-your-r-project" id="toc-before-you-start-your-r-project" class="nav-link" data-scroll-target="#before-you-start-your-r-project"><span class="header-section-number">5.1.1</span> Before you start: your R Project</a></li>
+  <li><a href="#before-you-start-importing-set-up-your-r-project" id="toc-before-you-start-importing-set-up-your-r-project" class="nav-link" data-scroll-target="#before-you-start-importing-set-up-your-r-project"><span class="header-section-number">5.2.1</span> Before you start importing: set up your R Project</a></li>
   </ul></li>
-  <li><a href="#two-ways-to-import-a-file" id="toc-two-ways-to-import-a-file" class="nav-link" data-scroll-target="#two-ways-to-import-a-file"><span class="header-section-number">5.2</span> Two ways to import a file</a>
+  <li><a href="#two-ways-to-import-a-file" id="toc-two-ways-to-import-a-file" class="nav-link" data-scroll-target="#two-ways-to-import-a-file"><span class="header-section-number">5.3</span> Two ways to import a file</a>
   <ul class="collapse">
-  <li><a href="#option-1-use-the-rstudio-menu" id="toc-option-1-use-the-rstudio-menu" class="nav-link" data-scroll-target="#option-1-use-the-rstudio-menu"><span class="header-section-number">5.2.1</span> Option 1: Use the <code>RStudio</code> menu</a></li>
-  <li><a href="#option-2-write-the-code-yourself" id="toc-option-2-write-the-code-yourself" class="nav-link" data-scroll-target="#option-2-write-the-code-yourself"><span class="header-section-number">5.2.2</span> Option 2: Write the code yourself</a></li>
+  <li><a href="#option-1-use-the-rstudio-menu" id="toc-option-1-use-the-rstudio-menu" class="nav-link" data-scroll-target="#option-1-use-the-rstudio-menu"><span class="header-section-number">5.3.1</span> Option 1: Use the <code>RStudio</code> menu</a></li>
+  <li><a href="#option-2-write-the-code-yourself" id="toc-option-2-write-the-code-yourself" class="nav-link" data-scroll-target="#option-2-write-the-code-yourself"><span class="header-section-number">5.3.2</span> Option 2: Write the code yourself</a></li>
   </ul></li>
-  <li><a href="#import-a-csv-file" id="toc-import-a-csv-file" class="nav-link" data-scroll-target="#import-a-csv-file"><span class="header-section-number">5.3</span> Import a CSV file</a></li>
-  <li><a href="#import-an-excel-file" id="toc-import-an-excel-file" class="nav-link" data-scroll-target="#import-an-excel-file"><span class="header-section-number">5.4</span> Import an Excel file</a>
+  <li><a href="#import-a-csv-file" id="toc-import-a-csv-file" class="nav-link" data-scroll-target="#import-a-csv-file"><span class="header-section-number">5.4</span> Import a CSV file</a></li>
+  <li><a href="#import-an-excel-file" id="toc-import-an-excel-file" class="nav-link" data-scroll-target="#import-an-excel-file"><span class="header-section-number">5.5</span> Import an Excel file</a>
   <ul class="collapse">
-  <li><a href="#data-frames-and-tibbles-a-quick-comparison" id="toc-data-frames-and-tibbles-a-quick-comparison" class="nav-link" data-scroll-target="#data-frames-and-tibbles-a-quick-comparison"><span class="header-section-number">5.4.1</span> Data frames and tibbles: a quick comparison</a></li>
+  <li><a href="#data-frames-and-tibbles-a-quick-comparison" id="toc-data-frames-and-tibbles-a-quick-comparison" class="nav-link" data-scroll-target="#data-frames-and-tibbles-a-quick-comparison"><span class="header-section-number">5.5.1</span> Data frames and tibbles: a quick comparison</a></li>
   </ul></li>
-  <li><a href="#load-an-rdata-file" id="toc-load-an-rdata-file" class="nav-link" data-scroll-target="#load-an-rdata-file"><span class="header-section-number">5.5</span> Load an RData file</a></li>
-  <li><a href="#check-your-data-after-importing" id="toc-check-your-data-after-importing" class="nav-link" data-scroll-target="#check-your-data-after-importing"><span class="header-section-number">5.6</span> Check your data after importing</a></li>
-  <li><a href="#saving-an-r-object-brief-introduction" id="toc-saving-an-r-object-brief-introduction" class="nav-link" data-scroll-target="#saving-an-r-object-brief-introduction"><span class="header-section-number">5.7</span> Saving an R object (brief introduction)</a></li>
-  <li><a href="#your-turn-to-practice" id="toc-your-turn-to-practice" class="nav-link" data-scroll-target="#your-turn-to-practice"><span class="header-section-number">5.8</span> Your Turn to Practice</a></li>
+  <li><a href="#load-an-rdata-file" id="toc-load-an-rdata-file" class="nav-link" data-scroll-target="#load-an-rdata-file"><span class="header-section-number">5.6</span> Load an RData file</a></li>
+  <li><a href="#check-your-data-after-importing" id="toc-check-your-data-after-importing" class="nav-link" data-scroll-target="#check-your-data-after-importing"><span class="header-section-number">5.7</span> Check your data after importing</a></li>
+  <li><a href="#saving-an-r-object-brief-introduction" id="toc-saving-an-r-object-brief-introduction" class="nav-link" data-scroll-target="#saving-an-r-object-brief-introduction"><span class="header-section-number">5.8</span> Saving an R object (brief introduction)</a></li>
+  <li><a href="#your-turn-to-practice" id="toc-your-turn-to-practice" class="nav-link" data-scroll-target="#your-turn-to-practice"><span class="header-section-number">5.9</span> Your Turn to Practice</a></li>
   </ul>
 </nav>
     </div>
@@ -470,8 +488,17 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 <h2 data-number="5.1" class="anchored" data-anchor-id="getting-data-into-r"><span class="header-section-number">5.1</span> Getting data into R</h2>
 <p>So far, we’ve worked with data that are already available in <code>R</code>. In the real world, you’ll usually have to bring your own data into <code>RStudio</code>. There are many ways to do this, but let’s keep things simple. We’ll practice importing three common file types: <strong>CSV</strong>, <strong>Excel</strong>, and <strong>RData</strong>.</p>
 <p>By the end, you should be able to import a file, give the resulting data a name, and make sure it loaded correctly.</p>
-<section id="before-you-start-your-r-project" class="level3" data-number="5.1.1">
-<h3 data-number="5.1.1" class="anchored" data-anchor-id="before-you-start-your-r-project"><span class="header-section-number">5.1.1</span> Before you start: your R Project</h3>
+</section>
+<section id="download-these-files" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="download-these-files"><span class="header-section-number">5.2</span> Download these files</h2>
+<ul>
+<li><p><a href="../data/practice1.csv" class="btn-download btn-download-sm" download="practice1.csv"><i class="bi bi-filetype-csv"></i> practice1.csv</a></p></li>
+<li><p><a href="../data/practice_categories.csv" class="btn-download btn-download-sm" download="practice_categories.csv"><i class="bi bi-filetype-csv"></i> practice_categories.csv</a></p></li>
+<li><p><a href="../data/practice1.xlsx" class="btn-download btn-download-sm" download="practice1.xlsx"><i class="bi bi-filetype-xlsx"></i> practice1.xlsx</a></p></li>
+<li><p><a href="../data/practice1.RData" class="btn-download btn-download-sm" download="practice1.RData"><i class="bi bi-download"></i> practice1.RData</a></p></li>
+</ul>
+<section id="before-you-start-importing-set-up-your-r-project" class="level3" data-number="5.2.1">
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="before-you-start-importing-set-up-your-r-project"><span class="header-section-number">5.2.1</span> Before you start importing: set up your R Project</h3>
 <p>Open the <code>R Project</code> you’ve been using for class. Put these three files in the <strong>same project folder</strong> as this lecture: <code>practice1.csv</code>, <code>practice1.xlsx</code>, and <code>practice1.RData</code>. We will also use <code>practice_categories.csv</code> for a short example about factors.</p>
 <p>When the files are in your project folder, you can refer to them by name rather than typing a long path. This is one reason we use <code>R Projects</code>!</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="A routine worth developing">
@@ -495,10 +522,10 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 </div>
 </section>
 </section>
-<section id="two-ways-to-import-a-file" class="level2" data-number="5.2">
-<h2 data-number="5.2" class="anchored" data-anchor-id="two-ways-to-import-a-file"><span class="header-section-number">5.2</span> Two ways to import a file</h2>
-<section id="option-1-use-the-rstudio-menu" class="level3" data-number="5.2.1">
-<h3 data-number="5.2.1" class="anchored" data-anchor-id="option-1-use-the-rstudio-menu"><span class="header-section-number">5.2.1</span> Option 1: Use the <code>RStudio</code> menu</h3>
+<section id="two-ways-to-import-a-file" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="two-ways-to-import-a-file"><span class="header-section-number">5.3</span> Two ways to import a file</h2>
+<section id="option-1-use-the-rstudio-menu" class="level3" data-number="5.3.1">
+<h3 data-number="5.3.1" class="anchored" data-anchor-id="option-1-use-the-rstudio-menu"><span class="header-section-number">5.3.1</span> Option 1: Use the <code>RStudio</code> menu</h3>
 <p><strong>This is still one of my favorite ways to get started.</strong> <code>RStudio</code> can help you find the file and generate the import code.</p>
 <p>For a <strong>CSV</strong> file, go to <strong>Environment → Import Dataset → From Text (base)</strong>. Browse to <code>practice1.csv</code>, check the preview and column headings, and import it. If the dialog offers an option to convert strings to factors, turn it on for this exercise.</p>
 <p>For an <strong>Excel</strong> file, go to <strong>Environment → Import Dataset → From Excel</strong>. Choose <code>practice1.xlsx</code>, check the preview, and import it. You may be prompted to install the <code>readxl</code> package first.</p>
@@ -517,13 +544,13 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 </div>
 </div>
 </section>
-<section id="option-2-write-the-code-yourself" class="level3" data-number="5.2.2">
-<h3 data-number="5.2.2" class="anchored" data-anchor-id="option-2-write-the-code-yourself"><span class="header-section-number">5.2.2</span> Option 2: Write the code yourself</h3>
+<section id="option-2-write-the-code-yourself" class="level3" data-number="5.3.2">
+<h3 data-number="5.3.2" class="anchored" data-anchor-id="option-2-write-the-code-yourself"><span class="header-section-number">5.3.2</span> Option 2: Write the code yourself</h3>
 <p>Once your files are in the project folder, writing the code is often even faster.</p>
 </section>
 </section>
-<section id="import-a-csv-file" class="level2" data-number="5.3">
-<h2 data-number="5.3" class="anchored" data-anchor-id="import-a-csv-file"><span class="header-section-number">5.3</span> Import a CSV file</h2>
+<section id="import-a-csv-file" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="import-a-csv-file"><span class="header-section-number">5.4</span> Import a CSV file</h2>
 <p>CSV stands for <em>comma-separated values</em>. A CSV file is a simple text file containing rows and columns of data. We’ll use the <strong>base R</strong> function <code>read.csv()</code>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Read the CSV and save it as an object named patients</span></span>
@@ -582,8 +609,8 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 </div>
 <p>Notice that the <code>group</code> column is a factor, while the <code>score</code> column is numeric.</p>
 </section>
-<section id="import-an-excel-file" class="level2" data-number="5.4">
-<h2 data-number="5.4" class="anchored" data-anchor-id="import-an-excel-file"><span class="header-section-number">5.4</span> Import an Excel file</h2>
+<section id="import-an-excel-file" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="import-an-excel-file"><span class="header-section-number">5.5</span> Import an Excel file</h2>
 <p>Excel workbooks (<code>.xlsx</code> or <code>.xls</code>) need a different function. We’ll use <code>read_excel()</code> from the <strong>readxl</strong> package.</p>
 <p>Install the package <strong>once</strong>, if needed, by running this in the Console:</p>
 <div class="cell">
@@ -622,8 +649,8 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 </div>
 <p>One difference: <code>read_excel()</code> does <strong>not</strong> have a <code>stringsAsFactors</code> argument. We’ll learn more about converting columns to factors later. For now, focus on importing the data correctly.</p>
 <p>If an Excel workbook has multiple sheets, you can specify one using <code>sheet =</code>, such as <code>read_excel("data/practice1.xlsx", sheet = 1)</code>.</p>
-<section id="data-frames-and-tibbles-a-quick-comparison" class="level3" data-number="5.4.1">
-<h3 data-number="5.4.1" class="anchored" data-anchor-id="data-frames-and-tibbles-a-quick-comparison"><span class="header-section-number">5.4.1</span> Data frames and tibbles: a quick comparison</h3>
+<section id="data-frames-and-tibbles-a-quick-comparison" class="level3" data-number="5.5.1">
+<h3 data-number="5.5.1" class="anchored" data-anchor-id="data-frames-and-tibbles-a-quick-comparison"><span class="header-section-number">5.5.1</span> Data frames and tibbles: a quick comparison</h3>
 <p>You might notice that our CSV and Excel imports look a little different in the <code>Console</code>. That’s normal! <strong>A <code>tibble</code> is a modern type of data frame</strong>. Both organize data into rows and columns, and both work with the R functions we’ll use in this course.</p>
 <table class="caption-top table">
 <colgroup>
@@ -684,8 +711,8 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 <p>One more distinction: <strong>the object format does not determine whether a column is a factor</strong>. Our <code>read.csv(..., stringsAsFactors = TRUE)</code> setting converts eligible text columns to factors, while <code>read_excel()</code> and <code>readr::read_csv()</code> generally leave text columns as characters. We’ll explore these differences later.</p>
 </section>
 </section>
-<section id="load-an-rdata-file" class="level2" data-number="5.5">
-<h2 data-number="5.5" class="anchored" data-anchor-id="load-an-rdata-file"><span class="header-section-number">5.5</span> Load an RData file</h2>
+<section id="load-an-rdata-file" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="load-an-rdata-file"><span class="header-section-number">5.6</span> Load an RData file</h2>
 <p>An <code>.RData</code> (or <code>.rda</code>) file stores one or more <code>R</code> objects. Unlike CSV and Excel imports, <code>load()</code> <strong>restores the original object names</strong> from the file. You do not normally assign the result of <code>load()</code> to a new data-frame object.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co">#---read in an RData file</span></span>
@@ -709,8 +736,8 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>p_data <span class="ot">&lt;-</span> practice1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="check-your-data-after-importing" class="level2" data-number="5.6">
-<h2 data-number="5.6" class="anchored" data-anchor-id="check-your-data-after-importing"><span class="header-section-number">5.6</span> Check your data after importing</h2>
+<section id="check-your-data-after-importing" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="check-your-data-after-importing"><span class="header-section-number">5.7</span> Check your data after importing</h2>
 <p><strong>Don’t skip this step!</strong> An import that runs without an error isn’t necessarily the import you intended. Check your work!</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Preview the first six rows</span></span>
@@ -765,8 +792,8 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 </div>
 </div>
 </section>
-<section id="saving-an-r-object-brief-introduction" class="level2" data-number="5.7">
-<h2 data-number="5.7" class="anchored" data-anchor-id="saving-an-r-object-brief-introduction"><span class="header-section-number">5.7</span> Saving an R object (brief introduction)</h2>
+<section id="saving-an-r-object-brief-introduction" class="level2" data-number="5.8">
+<h2 data-number="5.8" class="anchored" data-anchor-id="saving-an-r-object-brief-introduction"><span class="header-section-number">5.8</span> Saving an R object (brief introduction)</h2>
 <p>If you’ve created an object in <code>R</code>, you can save it to an <code>.RData</code> file and load it later.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Save one object to a file</span></span>
@@ -777,15 +804,9 @@ Before you can analyze data, you need to bring it into R and make sure it arrive
 </div>
 <p>You may also see <code>save.image()</code> used to save an entire workspace. <strong>I generally don’t recommend relying on saved workspaces.</strong> Saving your script and rerunning it is a much better habit.</p>
 </section>
-<section id="your-turn-to-practice" class="level2" data-number="5.8">
-<h2 data-number="5.8" class="anchored" data-anchor-id="your-turn-to-practice"><span class="header-section-number">5.8</span> Your Turn to Practice</h2>
-<p>Open a new <code>R script</code> and try importing and using these datasets:</p>
-<ul>
-<li><a href="../data/practice1.csv" download="practice1.csv">practice1.csv</a></li>
-<li><a href="../data/practice_categories.csv" download="practice_categories.csv">practice_categories.csv</a></li>
-<li><a href="../data/practice1.xlsx" download="practice1.xlsx">practice1.xlsx</a></li>
-<li><a href="../data/practice1.RData" download="practice1.RData">practice1.RData</a></li>
-</ul>
+<section id="your-turn-to-practice" class="level2" data-number="5.9">
+<h2 data-number="5.9" class="anchored" data-anchor-id="your-turn-to-practice"><span class="header-section-number">5.9</span> Your Turn to Practice</h2>
+<p>Open a new <code>R script</code> and try importing and using the datasets from above:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ============================================================</span></span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="co"># IMPORTING DATA: STUDENT PRACTICE</span></span>

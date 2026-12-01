@@ -111,7 +111,8 @@ ggplot(utah_counties) +
 
 There are several packages for pulling census data. However, they require unique API keys for each user. To shortcut the process, I have prepared a CSV file with county-level data for Utah. 
 
-Download the [census_data.csv](../data/census_data.csv){download="census_data.csv"}. Then move the census data into your project folder. 
+- Download the data: [<i class="bi bi-filetype-csv"></i> census_data.csv](../data/census_data.csv){.btn-download .btn-download-sm download="census_data.csv"}. 
+- Then move the census data into your project folder. 
 
 Let's look at the census data:
 

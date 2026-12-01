@@ -38,7 +38,7 @@ Likert **items** ask respondents to choose from ordered categories, such as *Str
 
 We will use a simulated teaching dataset containing five happiness-related Likert items and a grouping variable, `sex`.
 
-Download the [simulated_likert_data.csv](..data/simulated_likert_data.csv){download="simulated_likert_data.csv"} here.
+- Download the data: [<i class="bi bi-filetype-csv"></i>  simulated_likert_data.csv](..data/simulated_likert_data.csv){.btn-download .btn-download-sm download="simulated_likert_data.csv"}
 
 ```{r}
 # Install packages once if needed (remove # to run)

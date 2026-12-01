@@ -381,6 +381,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
       </ul>
   </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Reference Sheets</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/19_quick_references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">RStudio Quick Reference Guides</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
       </ul>
   </li>
     </ul>
@@ -479,7 +496,9 @@ Survey responses tell a richer story when their order and distribution are visib
 <section id="set-up-r-and-import-data" class="level2" data-number="11.2">
 <h2 data-number="11.2" class="anchored" data-anchor-id="set-up-r-and-import-data"><span class="header-section-number">11.2</span> Set up R and import data</h2>
 <p>We will use a simulated teaching dataset containing five happiness-related Likert items and a grouping variable, <code>sex</code>.</p>
-<p>Download the <a href="..data/simulated_likert_data.csv" download="simulated_likert_data.csv">simulated_likert_data.csv</a> here.</p>
+<ul>
+<li>Download the data: <a href="..data/simulated_likert_data.csv" class="btn-download btn-download-sm" download="simulated_likert_data.csv"><i class="bi bi-filetype-csv"></i> simulated_likert_data.csv</a></li>
+</ul>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Install packages once if needed (remove # to run)</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages(c("tidyverse", "gtsummary", "likert", "scales"))</span></span>
@@ -628,23 +647,23 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
 <span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>    laugh <span class="sc">~</span> <span class="st">"I laugh a lot"</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="pgwccdmjjz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#pgwccdmjjz table {
+<div id="vywtoghfkc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#vywtoghfkc table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#pgwccdmjjz thead, #pgwccdmjjz tbody, #pgwccdmjjz tfoot, #pgwccdmjjz tr, #pgwccdmjjz td, #pgwccdmjjz th {
+#vywtoghfkc thead, #vywtoghfkc tbody, #vywtoghfkc tfoot, #vywtoghfkc tr, #vywtoghfkc td, #vywtoghfkc th {
   border-style: none;
 }
 
-#pgwccdmjjz p {
+#vywtoghfkc p {
   margin: 0;
   padding: 0;
 }
 
-#pgwccdmjjz .gt_table {
+#vywtoghfkc .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -670,12 +689,12 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-left-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_caption {
+#vywtoghfkc .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#pgwccdmjjz .gt_title {
+#vywtoghfkc .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -687,7 +706,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-width: 0;
 }
 
-#pgwccdmjjz .gt_subtitle {
+#vywtoghfkc .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -699,7 +718,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-top-width: 0;
 }
 
-#pgwccdmjjz .gt_heading {
+#vywtoghfkc .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -711,13 +730,13 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_bottom_border {
+#vywtoghfkc .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_col_headings {
+#vywtoghfkc .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -732,7 +751,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_col_heading {
+#vywtoghfkc .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -752,7 +771,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   overflow-x: hidden;
 }
 
-#pgwccdmjjz .gt_column_spanner_outer {
+#vywtoghfkc .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -764,15 +783,15 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 4px;
 }
 
-#pgwccdmjjz .gt_column_spanner_outer:first-child {
+#vywtoghfkc .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#pgwccdmjjz .gt_column_spanner_outer:last-child {
+#vywtoghfkc .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#pgwccdmjjz .gt_column_spanner {
+#vywtoghfkc .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -784,11 +803,11 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   width: 100%;
 }
 
-#pgwccdmjjz .gt_spanner_row {
+#vywtoghfkc .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#pgwccdmjjz .gt_group_heading {
+#vywtoghfkc .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -814,7 +833,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   text-align: left;
 }
 
-#pgwccdmjjz .gt_empty_group_heading {
+#vywtoghfkc .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -829,15 +848,15 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   vertical-align: middle;
 }
 
-#pgwccdmjjz .gt_from_md > :first-child {
+#vywtoghfkc .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#pgwccdmjjz .gt_from_md > :last-child {
+#vywtoghfkc .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#pgwccdmjjz .gt_row {
+#vywtoghfkc .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -856,7 +875,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   overflow-x: hidden;
 }
 
-#pgwccdmjjz .gt_stub {
+#vywtoghfkc .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -869,7 +888,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#pgwccdmjjz .gt_stub_row_group {
+#vywtoghfkc .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -883,15 +902,15 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   vertical-align: top;
 }
 
-#pgwccdmjjz .gt_row_group_first td {
+#vywtoghfkc .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#pgwccdmjjz .gt_row_group_first th {
+#vywtoghfkc .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#pgwccdmjjz .gt_summary_row {
+#vywtoghfkc .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -901,16 +920,16 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#pgwccdmjjz .gt_first_summary_row {
+#vywtoghfkc .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_first_summary_row.thick {
+#vywtoghfkc .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#pgwccdmjjz .gt_last_summary_row {
+#vywtoghfkc .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -920,7 +939,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_grand_summary_row {
+#vywtoghfkc .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -930,7 +949,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#pgwccdmjjz .gt_first_grand_summary_row {
+#vywtoghfkc .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -940,7 +959,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-top-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_last_grand_summary_row_top {
+#vywtoghfkc .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -950,11 +969,11 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_striped {
+#vywtoghfkc .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#pgwccdmjjz .gt_table_body {
+#vywtoghfkc .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -963,7 +982,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_footnotes {
+#vywtoghfkc .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -977,7 +996,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_footnote {
+#vywtoghfkc .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -986,7 +1005,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#pgwccdmjjz .gt_sourcenotes {
+#vywtoghfkc .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1000,7 +1019,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#pgwccdmjjz .gt_sourcenote {
+#vywtoghfkc .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1008,72 +1027,72 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#pgwccdmjjz .gt_left {
+#vywtoghfkc .gt_left {
   text-align: left;
 }
 
-#pgwccdmjjz .gt_center {
+#vywtoghfkc .gt_center {
   text-align: center;
 }
 
-#pgwccdmjjz .gt_right {
+#vywtoghfkc .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#pgwccdmjjz .gt_font_normal {
+#vywtoghfkc .gt_font_normal {
   font-weight: normal;
 }
 
-#pgwccdmjjz .gt_font_bold {
+#vywtoghfkc .gt_font_bold {
   font-weight: bold;
 }
 
-#pgwccdmjjz .gt_font_italic {
+#vywtoghfkc .gt_font_italic {
   font-style: italic;
 }
 
-#pgwccdmjjz .gt_super {
+#vywtoghfkc .gt_super {
   font-size: 65%;
 }
 
-#pgwccdmjjz .gt_footnote_marks {
+#vywtoghfkc .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#pgwccdmjjz .gt_asterisk {
+#vywtoghfkc .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#pgwccdmjjz .gt_indent_1 {
+#vywtoghfkc .gt_indent_1 {
   text-indent: 5px;
 }
 
-#pgwccdmjjz .gt_indent_2 {
+#vywtoghfkc .gt_indent_2 {
   text-indent: 10px;
 }
 
-#pgwccdmjjz .gt_indent_3 {
+#vywtoghfkc .gt_indent_3 {
   text-indent: 15px;
 }
 
-#pgwccdmjjz .gt_indent_4 {
+#vywtoghfkc .gt_indent_4 {
   text-indent: 20px;
 }
 
-#pgwccdmjjz .gt_indent_5 {
+#vywtoghfkc .gt_indent_5 {
   text-indent: 25px;
 }
 
-#pgwccdmjjz .katex-display {
+#vywtoghfkc .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#pgwccdmjjz div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#vywtoghfkc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1254,23 +1273,23 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
 <span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    laugh <span class="sc">~</span> <span class="st">"I laugh a lot"</span>)) <span class="sc">%&gt;%</span></span>
 <span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="odwaqfpstw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#odwaqfpstw table {
+<div id="cuzijouyua" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#cuzijouyua table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#odwaqfpstw thead, #odwaqfpstw tbody, #odwaqfpstw tfoot, #odwaqfpstw tr, #odwaqfpstw td, #odwaqfpstw th {
+#cuzijouyua thead, #cuzijouyua tbody, #cuzijouyua tfoot, #cuzijouyua tr, #cuzijouyua td, #cuzijouyua th {
   border-style: none;
 }
 
-#odwaqfpstw p {
+#cuzijouyua p {
   margin: 0;
   padding: 0;
 }
 
-#odwaqfpstw .gt_table {
+#cuzijouyua .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1296,12 +1315,12 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-left-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_caption {
+#cuzijouyua .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#odwaqfpstw .gt_title {
+#cuzijouyua .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1313,7 +1332,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-width: 0;
 }
 
-#odwaqfpstw .gt_subtitle {
+#cuzijouyua .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1325,7 +1344,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-top-width: 0;
 }
 
-#odwaqfpstw .gt_heading {
+#cuzijouyua .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1337,13 +1356,13 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_bottom_border {
+#cuzijouyua .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_col_headings {
+#cuzijouyua .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1358,7 +1377,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_col_heading {
+#cuzijouyua .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1378,7 +1397,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   overflow-x: hidden;
 }
 
-#odwaqfpstw .gt_column_spanner_outer {
+#cuzijouyua .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1390,15 +1409,15 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 4px;
 }
 
-#odwaqfpstw .gt_column_spanner_outer:first-child {
+#cuzijouyua .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#odwaqfpstw .gt_column_spanner_outer:last-child {
+#cuzijouyua .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#odwaqfpstw .gt_column_spanner {
+#cuzijouyua .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1410,11 +1429,11 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   width: 100%;
 }
 
-#odwaqfpstw .gt_spanner_row {
+#cuzijouyua .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#odwaqfpstw .gt_group_heading {
+#cuzijouyua .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1440,7 +1459,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   text-align: left;
 }
 
-#odwaqfpstw .gt_empty_group_heading {
+#cuzijouyua .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1455,15 +1474,15 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   vertical-align: middle;
 }
 
-#odwaqfpstw .gt_from_md > :first-child {
+#cuzijouyua .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#odwaqfpstw .gt_from_md > :last-child {
+#cuzijouyua .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#odwaqfpstw .gt_row {
+#cuzijouyua .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1482,7 +1501,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   overflow-x: hidden;
 }
 
-#odwaqfpstw .gt_stub {
+#cuzijouyua .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1495,7 +1514,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#odwaqfpstw .gt_stub_row_group {
+#cuzijouyua .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1509,15 +1528,15 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   vertical-align: top;
 }
 
-#odwaqfpstw .gt_row_group_first td {
+#cuzijouyua .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#odwaqfpstw .gt_row_group_first th {
+#cuzijouyua .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#odwaqfpstw .gt_summary_row {
+#cuzijouyua .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1527,16 +1546,16 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#odwaqfpstw .gt_first_summary_row {
+#cuzijouyua .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_first_summary_row.thick {
+#cuzijouyua .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#odwaqfpstw .gt_last_summary_row {
+#cuzijouyua .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1546,7 +1565,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_grand_summary_row {
+#cuzijouyua .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1556,7 +1575,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#odwaqfpstw .gt_first_grand_summary_row {
+#cuzijouyua .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1566,7 +1585,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-top-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_last_grand_summary_row_top {
+#cuzijouyua .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1576,11 +1595,11 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_striped {
+#cuzijouyua .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#odwaqfpstw .gt_table_body {
+#cuzijouyua .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1589,7 +1608,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-bottom-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_footnotes {
+#cuzijouyua .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1603,7 +1622,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_footnote {
+#cuzijouyua .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1612,7 +1631,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#odwaqfpstw .gt_sourcenotes {
+#cuzijouyua .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1626,7 +1645,7 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   border-right-color: #D3D3D3;
 }
 
-#odwaqfpstw .gt_sourcenote {
+#cuzijouyua .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1634,72 +1653,72 @@ $ laugh      &lt;fct&gt; Disagree, Agree, Neither, Agree, Neither, Agree, Neithe
   padding-right: 5px;
 }
 
-#odwaqfpstw .gt_left {
+#cuzijouyua .gt_left {
   text-align: left;
 }
 
-#odwaqfpstw .gt_center {
+#cuzijouyua .gt_center {
   text-align: center;
 }
 
-#odwaqfpstw .gt_right {
+#cuzijouyua .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#odwaqfpstw .gt_font_normal {
+#cuzijouyua .gt_font_normal {
   font-weight: normal;
 }
 
-#odwaqfpstw .gt_font_bold {
+#cuzijouyua .gt_font_bold {
   font-weight: bold;
 }
 
-#odwaqfpstw .gt_font_italic {
+#cuzijouyua .gt_font_italic {
   font-style: italic;
 }
 
-#odwaqfpstw .gt_super {
+#cuzijouyua .gt_super {
   font-size: 65%;
 }
 
-#odwaqfpstw .gt_footnote_marks {
+#cuzijouyua .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#odwaqfpstw .gt_asterisk {
+#cuzijouyua .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#odwaqfpstw .gt_indent_1 {
+#cuzijouyua .gt_indent_1 {
   text-indent: 5px;
 }
 
-#odwaqfpstw .gt_indent_2 {
+#cuzijouyua .gt_indent_2 {
   text-indent: 10px;
 }
 
-#odwaqfpstw .gt_indent_3 {
+#cuzijouyua .gt_indent_3 {
   text-indent: 15px;
 }
 
-#odwaqfpstw .gt_indent_4 {
+#cuzijouyua .gt_indent_4 {
   text-indent: 20px;
 }
 
-#odwaqfpstw .gt_indent_5 {
+#cuzijouyua .gt_indent_5 {
   text-indent: 25px;
 }
 
-#odwaqfpstw .katex-display {
+#cuzijouyua .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#odwaqfpstw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#cuzijouyua div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>

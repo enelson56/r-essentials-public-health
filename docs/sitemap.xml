@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/05_importing_data.html</loc>
-    <lastmod>2026-11-30T22:11:11.772Z</lastmod>
+    <lastmod>2026-12-01T16:22:08.083Z</lastmod>
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/06_tidyverse_management.html</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/11_likert_plots.html</loc>
-    <lastmod>2026-11-30T22:11:11.816Z</lastmod>
+    <lastmod>2026-12-01T16:29:37.508Z</lastmod>
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/12_saving_plots.html</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/14_epi_curves.html</loc>
-    <lastmod>2026-11-30T22:11:11.848Z</lastmod>
+    <lastmod>2026-12-01T16:29:37.486Z</lastmod>
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/15_2x2_tables.html</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/18_making_maps.html</loc>
-    <lastmod>2026-11-30T22:21:12.045Z</lastmod>
+    <lastmod>2026-12-01T16:33:56.046Z</lastmod>
   </url>
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/03_terminology_solutions.html</loc>
@@ -111,5 +111,9 @@
   <url>
     <loc>https://enelson56.github.io/r-essentials-public-health/chapters/17_logistic_regression_solutions.html</loc>
     <lastmod>2026-11-30T22:11:11.958Z</lastmod>
+  </url>
+  <url>
+    <loc>https://enelson56.github.io/r-essentials-public-health/appendices/19_quick_references.html</loc>
+    <lastmod>2026-12-01T16:36:25.484Z</lastmod>
   </url>
 </urlset>

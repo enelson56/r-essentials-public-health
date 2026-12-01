@@ -59,6 +59,10 @@ book:
         - chapters/15_2x2_tables_solutions.qmd
         - chapters/16_linear_regression_solutions.qmd
         - chapters/17_logistic_regression_solutions.qmd
+    
+    - part: "Quick Reference Sheets"
+      chapters:
+        - appendices/19_quick_references.qmd
 
 format:
   html:
