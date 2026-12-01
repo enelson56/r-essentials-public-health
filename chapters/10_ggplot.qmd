@@ -66,7 +66,7 @@ ggplot(data = MyData, aes(x = Variable, y = AnotherVariable)) +
 
 For our plots, we will use a simulated dataset called `food.csv`. Let's start by calling in the `food` data.
 
-- Download the [food.csv](..data/food_data.csv){download="food_data.csv"} here
+- Download the [food.csv](data/food.csv){download="food.csv"} here
 
 ```{r}
 # Load packages before using their functions

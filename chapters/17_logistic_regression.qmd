@@ -89,9 +89,9 @@ tbl_regression(logmodel1, exponentiate = TRUE) %>%
 
 ## Further Reading
 
-- [R documentation: `glm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html)
-- [gtsummary regression tables](https://www.danieldsjoberg.com/gtsummary/articles/tbl_regression.html)
-- [UCLA statistical methods resources](https://stats.oarc.ucla.edu/other/dae/)
+- [R documentation: `glm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html){target="_blank"}
+- [gtsummary regression tables](https://www.danieldsjoberg.com/gtsummary/){target="_blank"}
+- [UCLA statistical methods resources](https://stats.oarc.ucla.edu/other/dae/){target="_blank"}
 
 
 ## Your Turn to Practice

@@ -11,7 +11,7 @@ title-block-style: none
 <div class="home-title-author">Erik J. Nelson, PhD, MPH</div>
 :::
 
-![](images/john_snow_cover.png){.home-cover-image}
+![](images/cover_image.png){.home-cover-image}
 
 :::
 

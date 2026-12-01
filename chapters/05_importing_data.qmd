@@ -31,13 +31,13 @@ By the end, you should be able to import a file, give the resulting data a name,
 
 ## Download these files
 
-- [<i class="bi bi-filetype-csv"></i> practice1.csv](../data/practice1.csv){.btn-download .btn-download-sm download="practice1.csv"}
+- [<i class="bi bi-filetype-csv"></i> practice1.csv](data/practice1.csv){.btn-download .btn-download-sm download="practice1.csv"}
 
-- [<i class="bi bi-filetype-csv"></i> practice_categories.csv](../data/practice_categories.csv){.btn-download .btn-download-sm download="practice_categories.csv"}
+- [<i class="bi bi-filetype-csv"></i> practice_categories.csv](data/practice_categories.csv){.btn-download .btn-download-sm download="practice_categories.csv"}
 
-- [<i class="bi bi-filetype-xlsx"></i> practice1.xlsx](../data/practice1.xlsx){.btn-download .btn-download-sm download="practice1.xlsx"}
+- [<i class="bi bi-filetype-xlsx"></i> practice1.xlsx](data/practice1.xlsx){.btn-download .btn-download-sm download="practice1.xlsx"}
 
-- [<i class="bi bi-download"></i>  practice1.RData](../data/practice1.RData){.btn-download .btn-download-sm download="practice1.RData"}
+- [<i class="bi bi-download"></i>  practice1.RData](data/practice1.RData){.btn-download .btn-download-sm download="practice1.RData"}
 
 ### Before you start importing: set up your R Project
 

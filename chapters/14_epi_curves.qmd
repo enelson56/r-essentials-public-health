@@ -34,7 +34,7 @@ Often, we have some measure of prevalence or incidence by some health region, st
 
 Here is our workflow:
 
-1.  Download the data: [<i class="bi bi-filetype-csv"></i> states.csv](../data/states.csv){.btn-download .btn-download-sm download="states.csv"} 
+1.  Download the data: [<i class="bi bi-filetype-csv"></i> states.csv](data/states.csv){.btn-download .btn-download-sm download="states.csv"} 
 2.  Place data into your project 
 3.  Import (read) `states.csv` data into `R`
 4.  Install and load `epiR` package
@@ -176,7 +176,7 @@ Let's make a true epi curve. Here we will use some old data exploring an outbrea
 
 Here is our workflow:
 
-1.  Download the data: [<i class="bi bi-filetype-csv"></i> jaundice.csv](../data/jaundice.csv){.btn-download .btn-download-sm download="jaundice.csv"} 
+1.  Download the data: [<i class="bi bi-filetype-csv"></i> jaundice.csv](data/jaundice.csv){.btn-download .btn-download-sm download="jaundice.csv"} 
 2.  Put the data file in your project `data/` folder
 3.  Import the data as `j` (for jaundice)
 4.  Format the date variable (this is always a pain)
@@ -350,7 +350,7 @@ ggplot(data=j_mini, aes(x=onset))+
 
 Copy the tasks into an R Script and have at it.
 
-- Download the data: [<i class="bi bi-filetype-csv"></i> epi_curve_data_country.csv](../data/epi_curve_data_country.csv){.btn-download .btn-download-sm download="epi_curve_data_country.csv"}
+- Download the data: [<i class="bi bi-filetype-csv"></i> epi_curve_data_country.csv](data/epi_curve_data_country.csv){.btn-download .btn-download-sm download="epi_curve_data_country.csv"}
 
 ```{r}
 # ============================================================

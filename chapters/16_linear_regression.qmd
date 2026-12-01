@@ -170,9 +170,9 @@ tbl_regression(model2,
 
 ## Further Reading
 
-- [R documentation: `lm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html)
-- [gtsummary regression tables](https://www.danieldsjoberg.com/gtsummary/articles/tbl_regression.html)
-- [UCLA statistical methods resources](https://stats.oarc.ucla.edu/other/dae/)
+- [R documentation: `lm()`](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html){target="_blank"}
+- [gtsummary regression tables](https://www.danieldsjoberg.com/gtsummary/){target="_blank"}
+- [UCLA statistical methods resources](https://stats.oarc.ucla.edu/other/dae/){target="_blank"}
 
 
 ## Your Turn to Practice
