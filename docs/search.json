@@ -1954,5 +1954,38 @@
       "Quick Reference Sheets",
       "<span class='chapter-number'>J</span>  <span class='chapter-title'>RStudio Quick Reference Guides</span>"
     ]
+  },
+  {
+    "objectID": "chapters/19_resources.html",
+    "href": "chapters/19_resources.html",
+    "title": "19  R Resources",
+    "section": "",
+    "text": "19.1 Some of my favorite R packages\nThe more you explore the possibilities in R, the more you will find packages that are best suited for the tasks that you wish to carry out. If you have made it this far in this book, it should be no surprise what some of my favorite packages are. I am including a short list here.",
+    "crumbs": [
+      "**Part IV: Epidemiology Topics**",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>R Resources</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/19_resources.html#some-of-my-favorite-r-packages",
+    "href": "chapters/19_resources.html#some-of-my-favorite-r-packages",
+    "title": "19  R Resources",
+    "section": "",
+    "text": "gtsummary - making tables; any table you can imagine; vignette/webpage\npsych - quick descriptive statistics; vignette/webpage\nepiR - common epidemiology situations; vignette/webpage\nsf - map making; vignette/webpage\nDescTools - great for understanding your data; vignette/webpage\nDataExplorer - for exploratory data analysis (EDA); vignette/webpage\ncorrplot - take correlation plotting to the next level; vignette/webpage\nRColorBrewer - best color palettes; vignette/webpage",
+    "crumbs": [
+      "**Part IV: Epidemiology Topics**",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>R Resources</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/19_resources.html#my-favorite-r-resources",
+    "href": "chapters/19_resources.html#my-favorite-r-resources",
+    "title": "19  R Resources",
+    "section": "19.2 My Favorite R Resources",
+    "text": "19.2 My Favorite R Resources\n\nTextbook like options\n\nR for Data Science\nThe Epidemiologist R Handbook\nR Cookbook\n\nWebpages\n\nR Cheat Sheets\nDr. Garret Saunders Statistics Notebook\nUCLA R Examples\nColorbrewer: Colors for Maps",
+    "crumbs": [
+      "**Part IV: Epidemiology Topics**",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>R Resources</span>"
+    ]
   }
 ]

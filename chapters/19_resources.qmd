@@ -1,0 +1,32 @@
+---
+title: "R Resources"
+subtitle: "Some of my favorite helpers"
+---
+
+The more you explore the possibilities in `R`, the more you will find packages that are best suited for the tasks that you wish to carry out. If you have made it this far in this book, it should be no surprise what some of my favorite packages are. I am including a short list here.
+
+## Some of my favorite `R` packages
+
+- `gtsummary` - making tables; any table you can imagine; [vignette/webpage](https://www.danieldsjoberg.com/gtsummary/index.html)
+- `psych` - quick descriptive statistics; [vignette/webpage](https://cran.r-project.org/web/packages/psychTools/vignettes/overview.pdf)
+- `epiR` - common epidemiology situations; [vignette/webpage](https://cran.r-project.org/web/packages/epiR/index.html)
+- `sf` - map making; [vignette/webpage](https://r-spatial.github.io/sf/)
+- `DescTools` - great for understanding your data; [vignette/webpage](https://cran.r-project.org/web/packages/DescTools/index.html)
+- `DataExplorer` - for exploratory data analysis (EDA); [vignette/webpage](https://cran.r-project.org/web/packages/DataExplorer/vignettes/dataexplorer-intro.html)
+- `corrplot` - take correlation plotting to the next level; [vignette/webpage](https://cran.r-project.org/web/packages/corrplot/vignettes/corrplot-intro.html)
+- `RColorBrewer` - best color palettes; [vignette/webpage](https://r-graph-gallery.com/38-rcolorbrewers-palettes.html)
+
+## My Favorite `R` Resources
+
+- **Textbook like options**
+
+  - [R for Data Science](https://r4ds.hadley.nz/)
+  - [The Epidemiologist R Handbook](https://www.epirhandbook.com/en/)
+  - [R Cookbook](https://rc2e.com/)
+
+- **Webpages**
+
+  - [R Cheat Sheets](https://opensource.posit.co/resources/cheatsheets/)
+  - Dr. Garret Saunders [Statistics Notebook](https://byuistats.github.io/Statistics-Notebook/)
+  - [UCLA R Examples](https://stats.oarc.ucla.edu/other/dae/)
+  - [Colorbrewer: Colors for Maps](https://colorbrewer2.org/)

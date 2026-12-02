@@ -49,6 +49,7 @@ book:
         - chapters/16_linear_regression.qmd
         - chapters/17_logistic_regression.qmd
         - chapters/18_making_maps.qmd
+        - chapters/19_resources.qmd
 
   appendices:
     - part: "Practice Solutions"
